@@ -1,0 +1,3178 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Two Way SMS API | Send &amp; Receive Text Messages | Africa’s Talking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Take advantage of an SMS short code to send and receive messages from your customers">
+    <link rel="icon" href="../img/favicons/favicon-16x16.png" type="image/png" size="16x16">
+    <link rel="icon" href="../img/favicons/favicon-32x32.png" type="image/png" size="32x32">
+    <link rel="icon" href="../img/favicons/favicon-96x96.png" type="image/png" size="96x96">
+    
+		<meta name="theme-color" content="#fc9206">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/3.0.1/js.cookie.min.js" 
+        integrity="sha512-wT7uPE7tOP6w4o28u1DN775jYjHQApdBnib5Pho4RB0Pgd9y7eSkAV1BTqQydupYDB9GBhTcQQzyNMPMV3cAew==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    </script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,500,600" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../stylesheets/twowaysms.min.css">
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+        
+            <script>
+    (function (i, s, o, g, r, a, m) {
+    i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+        (i[r].q = i[r].q || []).push(arguments)
+    }, i[r].l = 1 * new Date(); a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-76351642-1', 'auto');
+    ga('create', 'UA-173274110-1', 'auto', 'webDash');
+    ga('send', 'pageview');
+    ga('webDash.send', 'pageview');
+</script>
+
+<script type="text/javascript">
+    (function (e, t) {
+        var n = e.amplitude || { _q: [], _iq: {} }; var r = t.createElement("script")
+            ; r.type = "text/javascript"; r.async = true
+            ; r.src = "https://cdn.amplitude.com/libs/amplitude-4.5.2-min.gz.js"
+            ; r.onload = function () {
+                if (e.amplitude.runQueuedFunctions) {
+                    e.amplitude.runQueuedFunctions()
+                } else {
+                    console.log("[Amplitude] Error: could not load SDK")
+                }
+            }
+            ; var i = t.getElementsByTagName("script")[0]; i.parentNode.insertBefore(r, i)
+            ; function s(e, t) {
+            e.prototype[t] = function () {
+                this._q.push([t].concat(Array.prototype.slice.call(arguments, 0))); return this
+            }
+            }
+        var o = function () { this._q = []; return this }
+            ; var a = ["add", "append", "clearAll", "prepend", "set", "setOnce", "unset"]
+            ; for (var u = 0; u < a.length; u++) { s(o, a[u]) } n.Identify = o; var c = function () {
+            this._q = []
+                ; return this
+            }
+            ; var l = ["setProductId", "setQuantity", "setPrice", "setRevenueType", "setEventProperties"]
+            ; for (var p = 0; p < l.length; p++) { s(c, l[p]) } n.Revenue = c
+            ; var d = ["init", "logEvent", "logRevenue", "setUserId", "setUserProperties", "setOptOut",
+                "setVersionName", "setDomain", "setDeviceId", "setGlobalUserProperties", "identify",
+                "clearUserProperties", "setGroup", "logRevenueV2", "regenerateDeviceId", "logEventWithTimestamp",
+                "logEventWithGroups", "setSessionId", "resetSessionId"]
+            ; function v(e) {
+                function t(t) {
+                e[t] = function () {
+                    e._q.push([t].concat(Array.prototype.slice.call(arguments, 0)))
+                }
+                }
+                for (var n = 0; n < d.length; n++) { t(d[n]) }
+            } v(n); n.getInstance = function (e) {
+                e = (!e || e.length === 0 ? "$default_instance" : e).toLowerCase()
+                    ; if (!n._iq.hasOwnProperty(e)) { n._iq[e] = { _q: [] }; v(n._iq[e]) } return n._iq[e]
+            }
+            ; e.amplitude = n
+    })(window, document);
+
+    amplitude.getInstance().init("020683e4bf07b8dafbc2de739f50d56d");
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+    !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () {
+            n.callMethod ?
+            n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+        n.queue = []; t = b.createElement(e); t.async = !0;
+        t.src = v; s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '560882297725738');
+    fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=560882297725738&ev=PageView&noscript=1" /></noscript>
+<!-- End Facebook Pixel Code -->
+
+        
+
+        
+            <script>
+    window.intercomSettings = {
+        app_id: "zqbvfqge"
+    };
+</script>
+<script>
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', intercomSettings); } else { var d = document; var i = function () { i.c(arguments) }; i.q = []; i.c = function (args) { i.q.push(args) }; w.Intercom = i; function l() { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/zqbvfqge'; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); } if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })()
+</script>
+
+        
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-168800472-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-168800472-1');
+        </script>
+
+        <!-- Google tag Analytics 4 (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-KWKXV8R8CC');
+        </script>
+
+        <!-- Global site tag (gtag.js) - Google Ads: 925429926 -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-925429926"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-925429926');
+        </script>
+
+        
+
+        <script type="text/javascript" data-page='twowaysms' data-hasPricing='true' src="../javascripts/amplitude.js"></script>
+
+        <script type="text/javascript">
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "p1fy0tpkfi");
+        </script>
+        
+    
+ 
+    <script type="text/javascript" data-page='twowaysms' src="../javascripts/main.js"></script>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KWKXV8R8CC');
+</script>
+<body>
+
+	<div class="site-meta">
+    
+        <article class="text">
+            <h3>Important Notice: New Billing Structure and Terms of Service Update</h3>
+            <p>We are writing to announce several significant and positive updates to our platform, including revised Terms of Service, a new billing and invoicing system and revised product request process.</p>
+        </article>
+        <article class="image">
+            <a href="https://status.africastalking.com/incidents/11rpwtkkxnm4" target="_blank" class="orange button">
+                Read More Here
+            </a>
+        </article>
+    
+</div>
+<header>
+    <a href="../index.html" class="logo">
+    </a>
+    <nav>
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Product</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="../airtime.html" target="_self">Airtime</a>
+                    
+                        <a href="../chat.html" target="_self">Chat</a>
+                    
+                        <a href="../sms.html" target="_self">SMS</a>
+                    
+                        <a href="../ussd.html" target="_self">USSD</a>
+                    
+                        <a href="../voice.html" target="_self">Voice</a>
+                    
+                        <a href="../mobiledata.html" target="_self">Mobile Data</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="../pricing.html" target="_self">Pricing</a>
+            
+        
+            
+                <a href="../marketplace.html" target="_self">Marketplace</a>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Developers</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                    
+                        <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">About Us</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="../blog.html" target="_self">Blog</a>
+                    
+                        <a href="../about.html" target="_self">Our Story</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+            
+        
+            <span class="dropdown">
+                <a data-toggle="dropdown">
+                    <svg width="24" height="24" viewBox="0 0 24 24" focusable="false" id="i18n_icon">
+                        <path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path>
+                    </svg>
+                </a>                
+                <ul class="dropdown-menu">
+                    <a href="twowaysms@lang=en.html">English (EN)</a>
+                    <!-- <a href="?lang=sw">Swahili (SW)</a>
+                    <a href="?lang=fr">French (FR)</a> -->
+                </ul>
+            </span>
+         
+            <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+        
+        
+        <a id="sidebar_toggle">☰</a>
+    </nav>
+</header>
+<nav class="sidebar">
+    <a class="close">Close<i>✖</i></a>
+    
+        
+            <span class="sub-menu">
+                <a>Product</a>
+                
+                <ul class="menu">
+                
+                    <a href="../airtime.html" target="_self">Airtime</a>
+                
+                    <a href="../chat.html" target="_self">Chat</a>
+                
+                    <a href="../sms.html" target="_self">SMS</a>
+                
+                    <a href="../ussd.html" target="_self">USSD</a>
+                
+                    <a href="../voice.html" target="_self">Voice</a>
+                
+                    <a href="../mobiledata.html" target="_self">Mobile Data</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="../pricing.html" target="_self">Pricing</a>
+        
+    
+        
+            <a href="../marketplace.html" target="_self">Marketplace</a>
+        
+    
+        
+            <span class="sub-menu">
+                <a>Developers</a>
+                
+                <ul class="menu">
+                
+                    <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                
+                    <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <span class="sub-menu">
+                <a>About Us</a>
+                
+                <ul class="menu">
+                
+                    <a href="../blog.html" target="_self">Blog</a>
+                
+                    <a href="../about.html" target="_self">Our Story</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+        
+    
+     
+        <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+    
+</nav>
+<script >
+    function handleToggle() {
+        const fnClick = (event) => {
+            if (event.target.matches('.avatar')) {
+                document.querySelector('#toggleDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleDropdown')?.classList.add('hidden');
+            }
+
+            if (event.target.matches('.sm-avatar')) {
+                document.querySelector('#toggleSideDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleSideDropdown')?.classList.add('hidden');
+            }
+        };
+        
+        document.addEventListener('click', fnClick);
+    };
+
+    document.addEventListener('DOMContentLoaded', (event) => {
+        handleToggle();
+    });
+    
+</script>
+<section id="cookie_consent" class="hidden">
+    <div class="message">
+        We use cookies and similar technologies to improve your experience on our site. To learn more about this, view our
+        <a class="link" href="../privacy_policy.html" target="_blank">Privacy Policy</a>
+    </div>
+    <div class="buttons">
+        <a id="accept_btn" class="btn" href="javascript:void(0)">Got it!</a>
+    </div>
+</section>
+<script>
+const storageType = localStorage;
+const consentPropertyName = 'cookie_consent';
+
+const showPopup = () => !storageType.getItem(consentPropertyName);
+const saveToStorage = () => storageType.setItem(consentPropertyName, 'accept');
+
+window.addEventListener("load", () => {
+    const cookiePopup = document.getElementById('cookie_consent');
+    const acceptBtn = document.getElementById('accept_btn');
+
+    const acceptFn = event => {
+        saveToStorage();
+        cookiePopup.classList.add('hidden');
+    };
+
+    acceptBtn.addEventListener('click', acceptFn);
+
+    if (showPopup()) {
+        setTimeout(() => {
+            cookiePopup.classList.remove('hidden');
+        }, 20);
+    }
+
+});
+</script>
+    <section class="banner">
+        <article class="text">
+			<h2>Two way SMS</h2>
+			<p>Build a solution that provides two-way communication service using short codes. Whether you are looking to share information with you users or collect feedback, two way SMS is a great way to enrich customer engagement.</p>
+			<a target="_blank" href="https://account.africastalking.com/auth/register/" class="orange button">Start Building <object class="arrow" type="image/svg+xml" data="../img/arrow.svg"></object></a>
+		</article>
+    </section>
+    <section class="products">
+		<article class="text">
+			<h3>Product Overview</h3>
+			<p>Two Way SMS takes advantage of a short code(five digit number) that can be used to both send and receive messages from users. A short code can either be dedicated, meaning that it solely belongs to you or shared, which means that it is used by multiple users and differentiated by a keyword.</p>
+		</article>
+		<article class="product_grid">
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/shortcode_80b7c9dffc.svg">
+					<div class="content">
+						<h4>Standard Rated short code</h4>
+						<p>With this type of short code, an SMS is charged at the normal rate to send a message, but is free to receive a message for both senders and receivers.</p>
+					</div>
+				</article>
+				
+			</div>
+			
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/toll_free_b9efed88de.svg">
+					<div class="content">
+						<h4>Toll Free short code</h4>
+						<p>An end user interacts with this short code free of charge. The owner of this code bears the cost of all SMS that are sent and received on this code.</p>
+					</div>
+				</article>
+				
+			</div>
+			
+			 
+		</article>
+	</section>
+	<!-- <section class="use_cases">
+		<span class="use_cases_background"></span>
+		<article class="use_cases_videos">
+			<span class="video_wrapper">
+				<video width="100%" height="100%" controls>
+					<source src="movie.mp4" type="video/mp4">
+					<source src="movie.ogg" type="video/ogg">
+					Your browser does not support the video tag.
+				</video>
+			</span>
+		</article>
+		<article class="text">
+			<h3>Examples of use cases</h3>
+			<p>or incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+				nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit
+			</p>
+			<p>
+				n voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt
+				in culpa qui officia deserunt mollit anim id est laborum."
+			</p>
+			<a href="/" class="orange button">Read their story <object class="arrow" type="image/svg+xml" data="img/arrow.svg"></object></a>
+		</article>
+	</section> -->
+	<section class="use_cases_2">
+		<h3>Use cases</h3>
+		<div class="container">
+
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/survey_d8ea89dcfd.svg" />
+					<h4>Conduct a Survey</h4>
+					<p>Using mobile as a delivery tool for surveys ensures a wider, more targeted reach to your customers who provide valuable feedback. Short codes provide a great platform to collect live customer insights without hustle.</p>
+			</article>
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/sms_marketing_b604741482.svg" />
+					<h4>SMS Marketing</h4>
+					<p>Current and potential users can use short codes to enquire and get information about a new product or feature that you are advertising. This will help you forecast demand for you product or raise awareness.</p>
+			</article>
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/customer_engagement_platforms_68a1185139.svg" />
+					<h4>Customer Support</h4>
+					<p>Giving your users multiple channels to get support enhances their experience. Using keywords and short codes, your users can reach out to you with questions and you can get back to them with the relevant help.</p>
+			</article>
+			
+		</div>
+	</section>
+	
+	<section class="developers">
+		<object class="section_icon" type="image/svg+xml" data="../img/section_icon.svg"></object>
+		<h3>All you need to build - SMS</h3>
+		<article class="code">
+			<article class="editor">
+				<div class="container">
+					<div class="raw-html-embed"><div class="container">
+<span class="blue"># import package</span>
+<span><span class="brown">import</span> africastalking</span>
+<br>
+<span class="blue">#initialize SDK</span>
+<span>username = "YOUR_USERNAME"</span>
+<br>
+<span class="blue"># Initialize a service e.g. SMS</span>
+<span>sms = africastalking.<span class="grey">SMS</span></span>
+<br>
+<span class="blue"># Use the service synchronously</span>
+<span>response = sms.send("Hello There!", ["+2547XXXXXXXX"])</span>
+<br>
+<span><span class="orange">print</span>(response)</span>
+</div></div>
+				</div>
+			</article>
+			<article class="description">
+				<p class="yoda">AT Developers</p>
+				<h4>Start your first SMS campaign</h4>
+				<p class="content"><p class="content" style="-webkit-box-orient:vertical;-webkit-font-smoothing:antialiased;-webkit-line-clamp:4;-webkit-text-stroke-width:0px;color:rgb(124, 142, 155);display:-webkit-box;font-family:Montserrat, sans-serif;font-size:12px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:15px;margin-top:12px;max-width:220px;orphans:2;overflow:hidden;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">We have provided extensive resources to help you quickly build, integrate and test your applications.</p><p><br>&nbsp;</p></p>
+				<a target="_blank" href="https://developers.africastalking.com/docs/sms/sending/bulk" class="orange button">See sample code</a>
+			</article>
+		</article>
+	</section>
+	<section class="pricing" id="pricing">
+	<h3>Pricing</h3>
+	<span class="dropdown basic tabmenu button">
+		<a data-toggle="dropdown">Kenya</a>
+		<ul class="dropdown-menu toggle">
+			<a data-tab="benin">Benin</a>
+			<a data-tab="burkina_faso">Burkina Faso</a>
+			<a data-tab="burundi">Burundi</a>
+			<a data-tab="cameroon">Cameroon</a>
+			<a data-tab="ivory_coast">Côte d'Ivoire</a>
+			<a data-tab="egypt">Egypt</a>
+			<a data-tab="eswatini">Eswatini</a>
+			<a data-tab="ghana">Ghana</a>
+			<a data-tab="guinea_conackry">Guinea Conackry</a>
+			<a data-tab="kenya">Kenya</a>
+			<a data-tab="lesotho">Lesotho</a>
+			<a data-tab="malawi">Malawi</a>
+			<a data-tab="mali">Mali</a>
+			<a data-tab="namibia">Namibia</a>
+			<a data-tab="niger">Niger</a>
+			<a data-tab="nigeria">Nigeria</a>
+			<a data-tab="rwanda">Rwanda</a>
+			<a data-tab="senegal">Senegal</a>
+			<a data-tab="south_africa">South Africa</a>
+			<a data-tab="tanzania">Tanzania</a>
+			<a data-tab="togo">Togo</a>
+			<a data-tab="uganda">Uganda</a>
+			<a data-tab="zambia">Zambia</a>
+		</ul>
+	</span>
+	<br />
+	<article class="table tabs">
+		<div class="kenya tab show">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Deposit</th>
+						<th>Set Up</th>
+						<th>Monthly Maintenance per Telco</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Safaricom, Airtel, Equitel and Telkom</td>
+								<td>KES 10,000</td>
+								<td>Free</td>
+								<td>KES 15,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*prices are 16% VAT exclusive</i>
+<i class="table-meta">Raising a Toll Free Short Code attracts an extra charge of KES 5,000 (VAT exclusive)</i>
+			</span>
+			<span>
+				<h3>Shared Short Code (Keyword)</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>KES 5,000 + 16% VAT</td>
+								<td>KES 2,000 + 16% VAT</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3>Outgoing SMS costs (Toll-free codes)</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Basic Plan <br/> KES 0 - 19,999</th>
+						<th>Plus Plan <br/> KES 20,000 - 99,999</th>
+						<th>Premium Plan <br/> KES 100,000 - 399,999</th>
+						<th>Max Plan <br/> KES 400,000+</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Safaricom</td>
+								<td>KES 0.8</td>
+								<td>KES 0.7</td>
+								<td>KES 0.6</td>
+								<td>KES 0.4</td>
+							</tr>
+							
+							<tr>
+								<td>Airtel Kenya (Local Traffic)</td>
+								<td>KES 0.8</td>
+								<td>KES 0.8</td>
+								<td>KES 0.7</td>
+								<td>KES 0.6</td>
+							</tr>
+							
+							<tr>
+								<td>Other Kenyan Telcos</td>
+								<td>KES 0.8</td>
+								<td>KES 0.8</td>
+								<td>KES 0.7</td>
+								<td>KES 0.6</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="uganda tab ">
+			<span>
+				<h3>Incoming Messages</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Incoming Message Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN</td>
+								<td>UGX 65.00</td>
+							</tr>
+							
+							<tr>
+								<td>Airtel</td>
+								<td>UGX 65.00</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta"></i>
+			</span>
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>1. Paid to UCC</h4>
+				<table>
+					<thead>
+						<th>Shortcode Application</th>
+						<th>Entry Fee</th>
+						<th>Annual Fee</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>USD 295</td>
+								<td>USD 1,000</td>
+								<td>USD 2,360</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>2. Paid to Networks</h4>
+				<table>
+					<thead>
+						<th>Network</th>
+						<th>Set Up</th>
+						<th>Monthly Maintenance Fee</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN </td>
+								<td>UGX 450,000</td>
+								<td>UGX 250,000</td>
+							</tr>
+							
+							<tr>
+								<td>Airtel</td>
+								<td>UGX 450,000</td>
+								<td>UGX 250,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>3. Paid to Africa's Talking</h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>UGX 1,000,000</td>
+								<td>Free</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Toll Free Shortcode</th>
+						<th>SMS Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Reverse Billing</td>
+								<td>UGX 65</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Shared Short Code (Keyword)</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Free</td>
+								<td>UGX 200,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Toll Free Shortcode</th>
+						<th>SMS Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Reverse Billing</td>
+								<td>UGX 65</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="tanzania tab">
+			<span>
+				<h3>Incoming Messages</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Basic Plan <br/> TZS 0 - 499,999</th>
+						<th>Plus Plan <br/> TZS 500,000 - 2,499,999</th>
+						<th>Max Plan <br/> TZS 2,500,000+</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Vodacom</td>
+								<td>TZS 100</td>
+								<td>TZS 80</td>
+								<td><a target="_blank" href="https://africastalking.com/cdn-cgi/l/email-protection#90e4eae3f1fcf5e3d0f1f6e2f9f3f1e3e4f1fcfbf9fef7bef3fffdafe3e5f2faf5f3e4adc4f1feeaf1fef9f1b0c3f1fcf5e3b0dfe0e0ffe2e4e5fef9e4e9b0bdb0d5fee4f5e2e0e2f9e3f5b0d3fcf9f5fee4b6f1fde0abf3f3ade3fde3e5e3e3f4d0f1f6e2f9f3f1e3e4f1fcfbf9fef7bef3fffdbcb0f9fef6ffd0f1f6e2f9f3f1e3e4f1fcfbf9fef7bef3fffd">Contact Sales</a></td>
+							</tr>
+							
+							<tr>
+								<td>Airtel</td>
+								<td>TZS 100</td>
+								<td>TZS 80</td>
+								<td><a target="_blank" href="https://africastalking.com/cdn-cgi/l/email-protection#7d09070e1c11180e3d1c1b0f141e1c0e091c111614131a531e1210420e081f17181e0940291c13071c13141c5d2e1c11180e5d320d0d120f0908131409045d505d381309180f0d0f140e185d3e11141813095b1c100d461e1e400e100e080e0e193d1c1b0f141e1c0e091c111614131a531e1210515d14131b123d1c1b0f141e1c0e091c111614131a531e1210">Contact Sales</a></td>
+							</tr>
+							
+							<tr>
+								<td>Zantel</td>
+								<td>TZS 100</td>
+								<td>TZS 80</td>
+								<td><a target="_blank" href="https://africastalking.com/cdn-cgi/l/email-protection#88fcf2fbe9e4edfbc8e9eefae1ebe9fbfce9e4e3e1e6efa6ebe7e5b7fbfdeae2edebfcb5dce9e6f2e9e6e1e9a8dbe9e4edfba8c7f8f8e7fafcfde6e1fcf1a8a5a8cde6fcedfaf8fae1fbeda8cbe4e1ede6fcaee9e5f8b3ebebb5fbe5fbfdfbfbecc8e9eefae1ebe9fbfce9e4e3e1e6efa6ebe7e5a4a8e1e6eee7c8e9eefae1ebe9fbfce9e4e3e1e6efa6ebe7e5">Contact Sales</a></td>
+							</tr>
+							
+							<tr>
+								<td>Halotel</td>
+								<td>TZS 100</td>
+								<td>TZS 80</td>
+								<td><a target="_blank" href="https://africastalking.com/cdn-cgi/l/email-protection#83f7f9f0e2efe6f0c3e2e5f1eae0e2f0f7e2efe8eaede4ade0eceebcf0f6e1e9e6e0f7bed7e2edf9e2edeae2a3d0e2efe6f0a3ccf3f3ecf1f7f6edeaf7faa3aea3c6edf7e6f1f3f1eaf0e6a3c0efeae6edf7a5e2eef3b8e0e0bef0eef0f6f0f0e7c3e2e5f1eae0e2f0f7e2efe8eaede4ade0eceeafa3eaede5ecc3e2e5f1eae0e2f0f7e2efe8eaede4ade0ecee">Contact Sales</a></td>
+							</tr>
+							
+							<tr>
+								<td>TTCL</td>
+								<td>TZS 100</td>
+								<td>TZS 80</td>
+								<td><a target="_blank" href="https://africastalking.com/cdn-cgi/l/email-protection#186c626b79747d6b58797e6a717b796b6c79747371767f367b7775276b6d7a727d7b6c254c79766279767179384b79747d6b38576868776a6c6d76716c613835385d766c7d6a686a716b7d385b74717d766c3e797568237b7b256b756b6d6b6b7c58797e6a717b796b6c79747371767f367b7775343871767e7758797e6a717b796b6c79747371767f367b7775">Contact Sales</a></td>
+							</tr>
+							
+							<tr>
+								<td>Tigo</td>
+								<td>TZS 100</td>
+								<td>TZS 80</td>
+								<td><a target="_blank" href="https://africastalking.com/cdn-cgi/l/email-protection#0a7e70796b666f794a6b6c7863696b797e6b666163646d2469656735797f68606f697e375e6b64706b64636b2a596b666f792a457a7a65787e7f64637e732a272a4f647e6f787a7863796f2a4966636f647e2c6b677a316969377967797f79796e4a6b6c7863696b797e6b666163646d24696567262a63646c654a6b6c7863696b797e6b666163646d24696567">Contact Sales</a></td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Application</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Cost</th>
+						<th>Paid to</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Short code</td>
+								<td>$ 2000</td>
+								<td>TCRA</td>
+							</tr>
+							
+							<tr>
+								<td>Application Fee</td>
+								<td>$ 50</td>
+								<td>TCRA</td>
+							</tr>
+							
+							<tr>
+								<td>Administration Fee</td>
+								<td>TZS 1,600,000</td>
+								<td>Africa’s Talking</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Yearly Recurring</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Cost</th>
+						<th>Paid to</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Short code</td>
+								<td>$ 3000</td>
+								<td>TCRA</td>
+							</tr>
+							
+							<tr>
+								<td>Application Fee</td>
+								<td>$ 50</td>
+								<td>TCRA</td>
+							</tr>
+							
+							<tr>
+								<td>Maintainance Fee</td>
+								<td>TZS 3,000,000</td>
+								<td>Airtel</td>
+							</tr>
+							
+							<tr>
+								<td>Administration Fee</td>
+								<td>TZS 1,600,000</td>
+								<td>Africa’s Talking</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				Please note: Integration fees do not apply for renewals as the shortcode is already integrated at this stage.
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Integration (1st Year one off payment)</h4>
+				<table>
+					<thead>
+						<th>Mobile Operator</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Vodacom, Tigo</td>
+								<td>Free</td>
+							</tr>
+							
+							<tr>
+								<td>Airtel</td>
+								<td>$ 2000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Toll Free Shortcode</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Reverse Billing</td>
+								<td>TZS 150</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3>Shared Short Code (Keyword)</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Set up</td>
+								<td>TZS 198,500</td>
+							</tr>
+							
+							<tr>
+								<td>Monthly Maintenance</td>
+								<td>TZS 79,400</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Toll Free Shortcode</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Reverse Billing</td>
+								<td>TZS 150</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="rwanda tab">
+			<span>
+				<h3></h3>
+				<h4>Dedicated Shortcode</h4>
+				<table>
+					<thead>
+						<th>Service</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>RURA Application Fee</td>
+								<td>RWF 25000</td>
+							</tr>
+						
+							<tr>
+								<td>RURA Shortcode fee</td>
+								<td><a target="_blank" href="../docs/rwanda_rura_short_codes.pdf">See short code categories and their pricing</a></td>
+							</tr>
+						
+							<tr>
+								<td>Africa’s Talking Set up fee</td>
+								<td>RWF 173000 per Telco</td>
+							</tr>
+						
+							<tr>
+								<td>Set up fee(One off)</td>
+								<td>RWF 150000 per Telco</td>
+							</tr>
+						
+							<tr>
+								<td>Monthly maintenance fee</td>
+								<td>RWF 43300 per Telco</td>
+							</tr>
+												
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Shared Shortcode (Keyword)</h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Set up fee</th>
+						<th>Monthly maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN</td>
+								<td>Free</td>
+								<td>RWF 13000</td>
+							</tr>
+							
+							<tr>
+								<td>Airtel</td>
+								<td>Free</td>
+								<td>RWF 35000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3>Price Per SMS</h3>
+				<h4>Price Per SMS</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>MTN</th>
+						<th>Tigo & Airtel</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Incoming SMS</td>
+								<td>RWF 7</td>
+								<td>RWF 5</td>
+							</tr>
+							
+							<tr>
+								<td>Outgoing SMS</td>
+								<td><a target="_blank" href="bulksms.html#pricing">See Bulk SMS Pricing</a></td>
+								<td><a target="_blank" href="bulksms.html#pricing">See Bulk SMS Pricing</a></td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="nigeria tab">
+			<span>
+				<h3></h3>
+				<h4>Shared Short Code (Keyword)</h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Free</td>
+								<td>NGN 10,000 + 7.5% VAT</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Dedicated Short Code</h4>
+				<table>
+					<thead>
+						<th>Connection Fees</th>
+						<th>Pricing</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>NCC Application Fee</td>
+								<td>NGN 11,500</td>
+							</tr>
+							
+							<tr>
+								<td>Code Acquisition</td>
+								<td>NGN 100,000</td>
+							</tr>
+							
+							<tr>
+								<td>Integration Fee</td>
+								<td>NGN 100,000</td>
+							</tr>
+							
+							<tr>
+								<td>Monthly Maintenance</td>
+								<td>NGN 70,000 + 7.5% VAT</td>
+							</tr>
+							
+							<tr>
+								<td>Connection Fee to MTN (All Sectors)</td>
+								<td>NGN 500,0000</td>
+							</tr>
+							
+							<tr>
+								<td>Connection Fee to 9mobile (Financial Institutions)</td>
+								<td>NGN 770,000</td>
+							</tr>
+							
+				</table>
+				<i class="table-meta">* A Compulsory deposit of NGN 510,000 is required to cater for MO and MT.</i>
+
+Minimum session cost of 100,000 sessions on Airtel and MTN for MO/MT Billing 
+Minimum session cost of 500,000 sessions on 9mobile for MO/MT Billing 
+Minimum session cost of 250,000 sessions on Glo for MO/MT Billing
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Cost of SMS</h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Incoming </td>
+								<td>NGN 2.90</td>
+							</tr>
+							
+							<tr>
+								<td>Outgoing </td>
+								<td>NGN 2.90</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="zambia tab">
+			<span>
+				<h3></h3>
+				<h4>1. Paid to ZICTA</h4>
+				<table>
+					<thead>
+						<th>Shortcode format</th>
+						<th>Application Fee</th>
+						<th>Annual Fee</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>4 Digit Code (Used for Two Way SMS only)</td>
+								<td>ZMW 16,000</td>
+								<td>ZMW 24,000</td>
+							</tr>
+							
+							<tr>
+								<td>3 Digit Code (Used for Two Way SMS and USSD)</td>
+								<td>ZMW 16,000</td>
+								<td>ZMW 40,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+					<br />
+			</span>
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>2. Paid to Africa's Talking</h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>ZMW 700</td>
+								<td>ZMW 1,500</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3>Shared Short Code</h3>
+				<h4>3. Paid to Africa's Talking</h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>ZMW 700</td>
+								<td>ZMW 500</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<br />
+			</span>
+			<span>
+				<h3>Price per SMS</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Incoming SMS</td>
+								<td>ZMW 0.4</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="malawi tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Airtel Malawi</td>
+								<td>MWK 300,000</td>
+								<td>MWK 185,000</td>
+							</tr>
+							
+							<tr>
+								<td>TNM</td>
+								<td>MWK 300,000</td>
+								<td>MWK 185,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Shared Short Code (Keyword)</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Free</td>
+								<td>MWK 31,250</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Incoming SMS</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>SMS Cost </td>
+								<td>MWK 15</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="ethiopia tab">
+			<span>
+				<h3>Outgoing Messages</h3>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Basic <br />ETB 0 - 5,300</th>
+						<th>Plus <br />ETB 5,301 - 27,600</b></th>
+						<th>Premium <br />ETB 27,601 - 111,000</th>
+						<th>Max <br />ETB 111,000+</th>
+					</thead>
+					<tbody>
+						<tr>
+							<td>Ethio Telecom</td>
+							<td>ETB 0.15</td>
+							<td>ETB 0.10</td>
+							<td>ETB 0.05</td>
+							<td>ETB 0.04</td>
+						</tr>
+					</tbody>
+				</table>
+				<i class="table-meta">* Messages will be sent out using the Short Code</i>
+			</span>
+			<span>
+				<h3>Incoming Messages</h3>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Basic <br />ETB 0 - 5,300</th>
+						<th>Plus <br />ETB 5,301 - 27,600</b></th>
+						<th>Premium <br />ETB 27,601 - 111,000</th>
+						<th>Max <br />ETB 111,000+</th>
+					</thead>
+					<tbody>
+						<tr>
+							<td>Ethio Telecom</td>
+							<td>ETB 0.20</td>
+							<td>ETB 0.20</td>
+							<td>ETB 0.15</td>
+							<td>ETB 0.10</td>
+						</tr>
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<table>
+					<thead>
+						<th>Set Up Fee</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						<tr>
+							<td>ETB 1,440</td>
+							<td>ETB 1,000</td>
+						</tr>
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Shared Short Code (Keyword)</h3>
+				<table>
+					<thead>
+						<th>Category</th>
+						<th>Set Up Fee</th>
+						<th>Subscription Fee</th>
+						<th>Monthly Maintenance</th>
+						<th>Current Available Code</th>
+					</thead>
+					<tbody>
+						<tr>
+							<td><b>Bronze</b></td>
+							<td>Free</td>
+							<td>1,440 ETB</td>
+							<td>Free</td>
+							<td>8065 (Bulk) and 8165 (Premium)</td>
+						</tr>
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Untitled</h3>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Basic Plan <br />ETB 0 - 5,300</th>
+						<th>Plus Plan <br />ETB 5,301 - 27,600</th>
+						<th>Premium Plan <br />ETB 27,601 - 111,000</th>
+						<th>Max Plan <br />ETB 111,000+</th>
+					</thead>
+					<tbody>
+						<tr>
+							<td><b>Ethio Telecom</b></td>
+							<td>ETB 3.50</td>
+							<td>ETB 3.40</td>
+							<td>ETB 3.20</td>
+							<td>ETB 3.00</td>
+						</tr>
+					</tbody>
+				</table>
+				<i class="table-meta">* Messages will be sent out using the Short Code</i>
+			</span>
+		</div>
+		<div class="ivory_coast tab">
+			<span>
+				<h3>Incoming Messages</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Basic Plan <br/> FCFA 0 - 2,499</th>
+						<th>Plus Plan <br/> FCFA 2,500 - 12,499</th>
+						<th>Premium <br/> Plan FCFA 12,500 - 49,999</th>
+						<th>Max Plan <br/> FCFA 50,000+</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN</td>
+								<td>FCFA 100</td>
+								<td>FCFA 90</td>
+								<td>FCFA 80</td>
+								<td>FCFA 80</td>
+							</tr>
+							
+							<tr>
+								<td>Orange</td>
+								<td>FCFA 100</td>
+								<td>FCFA 90</td>
+								<td>FCFA 80</td>
+								<td>FCFA 80</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Short Code Application Fee</th>
+						<th>Regulatory Agency Application Fee</th>
+						<th>ARTCI Annual Fee</th>
+						<th>Annual Maintenace Fee</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>4-digit Code</td>
+								<td>FCFA 600,000</td>
+								<td>FCFA 2,000,000</td>
+								<td>FCFA 2,000,000</td>
+								<td>FCFA 2,160,000</td>
+							</tr>
+							
+							<tr>
+								<td>5-digit Code</td>
+								<td>FCFA 600,000</td>
+								<td>FCFA 1,000,000</td>
+								<td>FCFA 1,000,000</td>
+								<td>FCFA 2,160,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Shared Short Code (Keyword)</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>FCFA 0</td>
+								<td>FCFA 77,250</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="south_africa tab">
+			<span>
+				<h3></h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							
+							<tr>
+								<td>Incoming SMS</td>
+								<td>ZAR 0.70</td>
+							</tr>
+							
+							
+							<tr>
+								<td>Outgoing SMS</td>
+								<td>ZAR 0.24</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3>Single Bind</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							
+							<tr>
+								<td>Set Up</td>
+								<td>ZAR 4,200</td>
+							</tr>
+							
+							
+							<tr>
+								<td>Monthly Maintenance</td>
+								<td>ZAR 1,200</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="ghana tab">
+			<span>
+				<h3>Dedicated Short Code (Toll Free)</h3>
+				<h4>Price Per SMS (Paid by the Business)</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>MTN</th>
+						<th>AirtelTigo</th>
+						<th>Vodafone</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Incoming SMS</td>
+								<td>GHS 0.053</td>
+								<td>GHS 0.053</td>
+								<td>GHS 0.053</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Application Fees - NCA</h4>
+				<table>
+					<thead>
+						<th>Service</th>
+						<th>Duration</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Application Fee</td>
+								<td>One-off</td>
+								<td>GHS 1,500</td>
+							</tr>
+							
+							<tr>
+								<td>Annual 4-digit Short Code Fee</td>
+								<td>Annual</td>
+								<td>GHS 500</td>
+							</tr>
+							
+							<tr>
+								<td>Annual 3-digit Short Code Fee</td>
+								<td>Annual</td>
+								<td>GHS 2100</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Telco Costs</h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Set Up Cost</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN</td>
+								<td>GHS 4,000</td>
+								<td>GHS 4,000</td>
+							</tr>
+							
+							<tr>
+								<td>AirtelTigo</td>
+								<td>GHS 4,000</td>
+								<td>GHS 4,000</td>
+							</tr>
+							
+							<tr>
+								<td>Vodafone</td>
+								<td>GHS 4,000</td>
+								<td>GHS 4,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3> Shared Short Code (Toll Free)</h3>
+				<h4>Price Per SMS (Paid by the Business)</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>MTN</th>
+						<th>AirtelTigo</th>
+						<th>Vodafone</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Incoming SMS </td>
+								<td>GHS 0.053</td>
+								<td>GHS 0.053</td>
+								<td>GHS 0.053</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Application Fees - Africa’s Talking</h4>
+				<table>
+					<thead>
+						<th>Service</th>
+						<th>Duration</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Application Fee</td>
+								<td>One-off</td>
+								<td>GHS 1,500</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Telco Costs</h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Set Up Cost</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN</td>
+								<td>GHS 0</td>
+								<td>GHS 1,000</td>
+							</tr>
+							
+							<tr>
+								<td>AirtelTigo</td>
+								<td>GHS 0</td>
+								<td>GHS 1,000</td>
+							</tr>
+							
+							<tr>
+								<td>Vodafone </td>
+								<td>GHS 0</td>
+								<td>GHS 1,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Shared Short Code (Standard Rated)</h3>
+				<h4>Price Per SMS (Paid by the End User)</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>MTN</th>
+						<th>AirtelTigo</th>
+						<th>Vodafone</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Incoming SMS</td>
+								<td>GHS 0.53</td>
+								<td>GHS 0.53</td>
+								<td>GHS 0.53</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Shared Shortcode</h3>
+				<h4>Standard Rated</h4>
+				<table>
+					<thead>
+						<th>Setup</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>GHS 3,000</td>
+								<td>GHS 1,000</td>
+							</tr>
+							
+								<tr>
+									<td>GHC 1,800</td>
+									<td>GHC 250</td>
+								</tr>
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="senegal tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Set Up Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 550,000</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 1,100,000</td>
+							</tr>
+							
+							<tr>
+								<td>Free (Telco)</td>
+								<td>	CFA 550,000</td>
+							</tr>
+							
+							<tr>
+								<td>Expresso (Telco)</td>
+								<td>CFA 550,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 550,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Free (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Expresso (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*Minimum commitment of 1-year</i>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 20</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>CFA 20</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="niger tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Set Up Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator </td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 1,100,000</td>
+							</tr>
+							
+							<tr>
+								<td>Airtel (Telco)</td>
+								<td>CFA 700,000</td>
+							</tr>
+							
+							<tr>
+								<td>Moov (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 1,100,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 75,000</td>
+							</tr>
+							
+							<tr>
+								<td>Airtel (Telco)</td>
+								<td>CFA 75,000</td>
+							</tr>
+							
+							<tr>
+								<td>Moov (Telco)</td>
+								<td>CFA 75,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				*Minimum commitment of 1-year
+			</span>
+			<span>
+				<h3></h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 20</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS </td>
+								<td>CFA 20</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="mali tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Set Up Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator </td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 700,000</td>
+							</tr>
+							
+							<tr>
+								<td>Malitel (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>Telecel (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 1,100,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Malitel (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Telecel (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*Minimum commitment of 1-year</i>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 28</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>CFA 28</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="guinea_conackry tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Set Up Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 700,000</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>MTN (Telco)</td>
+								<td>CFA 550,000</td>
+							</tr>
+							
+							<tr>
+								<td>Cellcom (Telco)</td>
+								<td>CFA 550,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 700,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 75,000</td>
+							</tr>
+							
+							<tr>
+								<td>MTN (Telco)</td>
+								<td>CFA 75,000</td>
+							</tr>
+							
+							<tr>
+								<td>Cellcom (Telco)</td>
+								<td>CFA 75,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*Minimum commitment of 1-year</i>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 20</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>CFA 20</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="cameroon tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Setup Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>MTN (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>Camtel (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+							<tr>
+								<td>Nextel (Telco)</td>
+								<td>CFA 400,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 1,100,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Camtel (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Nextel (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*Minimum commitment of 1-year</i>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS - MTN</td>
+								<td>CFA 40</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS - MTN</td>
+								<td>CFA 40</td>
+							</tr>
+							
+							<tr>
+								<td>MO SMS - Other Telcos</td>
+								<td>CFA 20</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS - Other Telcos</td>
+								<td>CFA 20</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="burundi tab">
+			<span>
+				<h3></h3>
+				<h4>Setup Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 1,500,000</td>
+							</tr>
+							
+							<tr>
+								<td>Econet (Telco)</td>
+								<td>CFA 0</td>
+							</tr>
+							
+							<tr>
+								<td>Lumitel (Telco)</td>
+								<td>CFA 0</td>
+							</tr>
+							
+							<tr>
+								<td>Smart (Telco)</td>
+								<td>CFA 0</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees </h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 1,500,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Econet (Telco)</td>
+								<td>CFA 159,000</td>
+							</tr>
+							
+							<tr>
+								<td>Lumitel (Telco)</td>
+								<td>CFA 117,000</td>
+							</tr>
+							
+							<tr>
+								<td>Smart (Telco)</td>
+								<td>CFA 117,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*Minimum commitment of 1-year</i>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 10</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>CFA 10</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="benin tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Set Up Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 350,000</td>
+							</tr>
+							
+							<tr>
+								<td>MTN (Telco)</td>
+								<td>CFA 350,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 1,100,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTN (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				*Minimum commitment of 1-year
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 10</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>CFA 10</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="burkina_faso tab">
+			<span>
+				<h3></h3>
+				<h4>Setup Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>ARCE(Regulator)</td>
+								<td>CFA 503 ,000</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 800,000</td>
+							</tr>
+							
+							<tr>
+								<td>Onatel (Telco) </td>
+								<td>CFA 800,000</td>
+							</tr>
+							
+							<tr>
+								<td>Telecel (Telco) </td>
+								<td>CFA 800,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>ARCE (Regulator)</td>
+								<td>CFA 550,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>CFA 85,000</td>
+							</tr>
+							
+							<tr>
+								<td>Onatel (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+							<tr>
+								<td>Telecel (Telco)</td>
+								<td>CFA 42,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*Minimum commitment of 1-year</i>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 23</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>CFA 23</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="togo tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Set Up Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 700,000</td>
+							</tr>
+							
+							<tr>
+								<td>Togocel (Telco)</td>
+								<td>CFA 700,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>CFA 1,100,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Togocel (Telco)</td>
+								<td>CFA 117,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				*Minimum commitment of 1-year
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>CFA 25</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>CFA 25</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="namibia tab">
+			<span>
+				<h3>Dedicated Short Code (Standard Rated)</h3>
+				<h4>Price Per SMS</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>MTC</th>
+						<th>Telecom Namibia</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Outgoing  SMS</td>
+								<td>NAD 0.25</td>
+								<td>NAD 0.25</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Telco Costs</h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Set Up Cost</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MTC</td>
+								<td>NAD 4,500</td>
+								<td>NAD 2,300</td>
+							</tr>
+							
+							<tr>
+								<td>Telcom Namibia </td>
+								<td>NAD 4,500</td>
+								<td>NAD 2,300</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+		<div class="lesotho tab">
+			<span>
+				<h3>Dedicated Short Code (Standard Rated)</h3>
+				<h4>Price Per SMS</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Econet</th>
+						<th>Vodacom</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Outgoing SMS</td>
+								<td>Loti 0.30</td>
+								<td>Loti 0.30</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Telco Costs</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Set Up Cost</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Econet</td>
+								<td>Loti 5,100</td>
+								<td>Loti 6,100</td>
+							</tr>
+							
+							<tr>
+								<td>Vodacom</td>
+								<td>Loti 5,100</td>
+								<td>Loti 6,100</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="eswatini tab">
+			<span>
+				<h3>Dedicated Short Code (Standard Rated)</h3>
+				<h4>Price Per SMS</h4>
+				<table>
+					<thead>
+						<th>Item</th>
+						<th>Eswatini Mobile</th>
+						<th>MTN</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Outgoing SMS</td>
+								<td>SZL 0.8</td>
+								<td>SZL 0.8</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Telco Costs</h4>
+				<table>
+					<thead>
+						<th>Telco</th>
+						<th>Set Up Cost</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Econet</td>
+								<td>SZL 4,500</td>
+								<td>SZL 3,300</td>
+							</tr>
+							
+							<tr>
+								<td>Vodacom</td>
+								<td>SZL 4,500</td>
+								<td>SZL 3,300</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="egypt tab">
+			<span>
+				<h3>Dedicated Short Code</h3>
+				<h4>Setup Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>EGP 0</td>
+							</tr>
+							
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>EGP 0</td>
+							</tr>
+							
+							<tr>
+								<td>Vodafone (Telco)</td>
+								<td>EGP 0</td>
+							</tr>
+							
+							<tr>
+								<td>Etisalat (Telco)</td>
+								<td>EGP 0</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Annual Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Regulator</td>
+								<td>EGP 20,000</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>Monthly Maintenance Fees</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>Orange (Telco)</td>
+								<td>EGP 1,400</td>
+							</tr>
+							
+							<tr>
+								<td>Vodafone (Telco)</td>
+								<td>EGP 1,400</td>
+							</tr>
+							
+							<tr>
+								<td>Etisalat (Telco)</td>
+								<td>EGP 1,400</td>
+							</tr>
+							
+							<tr>
+								<td>We (Telco)</td>
+								<td>EGP 1,400</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				<i class="table-meta">*Minimum commitment of 1-year</i>
+			</span>
+			<span>
+				<h3></h3>
+				<h4>MO and MT Cost</h4>
+				<table>
+					<thead>
+						<th>Entity</th>
+						<th>Cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>MO SMS</td>
+								<td>EGP 0</td>
+							</tr>
+							
+							<tr>
+								<td>MT SMS</td>
+								<td>EGP 0.2</td>
+							</tr>
+							
+					</tbody>
+				</table>
+				
+			</span>
+		</div>
+	</article>
+</section>
+	<section class="sign_up">
+    <object class="section_pattern" type="image/svg+xml" data="../img/section_pattern.svg"></object>
+    <article>
+        <h3>Ready to get started?</h3>
+        
+            <a class="orange button" target="_blank" href="https://account.africastalking.com/auth/register/">Yes, Sign me up!</a>
+        
+    </article>
+</section>
+	<footer>
+    
+        <nav class="">
+            <h4>PRODUCTS</h4>
+            
+                <a href="../sms.html" target="_self">SMS</a>
+            
+                <a href="../ussd.html" target="_self">USSD</a>
+            
+                <a href="../voice.html" target="_self">Voice</a>
+            
+                <a href="../airtime.html" target="_self">Airtime</a>
+            
+                <a href="../mobiledata.html" target="_self">Mobile Data</a>
+            
+                <a href="../chat.html" target="_self">Chat</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>RESOURCES</h4>
+            
+                <a href="http://help.africastalking.com/" target="_blank">Support</a>
+            
+                <a href="https://developers.africastalking.com/" target="_blank">Developers</a>
+            
+                <a href="https://github.com/AfricasTalkingLtd" target="_blank">Github</a>
+            
+                <a href="https://status.africastalking.com/" target="_blank">Status</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>COMPANY</h4>
+            
+                <a href="../about.html" target="_self">Our Story</a>
+            
+                <a href="../about/index.html#contactus" target="_self">Contact Us</a>
+            
+                <a href="../careers.html" target="_self">Careers</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>LEGAL</h4>
+            
+                <a href="../terms_of_service.html" target="_self">Terms of Service</a>
+            
+                <a href="../privacy_policy.html" target="_self">Privacy Policy</a>
+            
+                <a href="../service_level_agreement.html" target="_self">Service Level Agreement</a>
+            
+                <a href="../code_of_conduct.html" target="_self">Code of Conduct</a>
+            
+                <a href="../marketplace/terms_of_service.html" target="_self">Marketplace Terms of Service</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>FIND US</h4>
+            
+                <a href="https://www.facebook.com/africastalking/" target="_blank">Facebook</a>
+            
+                <a href="https://twitter.com/Africastalking/" target="_blank">Twitter</a>
+            
+                <a href="https://www.instagram.com/africastalking" target="_blank">Instagram</a>
+            
+                <a href="https://www.linkedin.com/company/africa&#39;s-talking-ltd" target="_blank">LinkedIn</a>
+            
+                <a href="https://www.youtube.com/channel/UCqzHjklPY_mis5xhp9YtAeg/" target="_blank">YouTube</a>
+            
+                <a href="https://www.tiktok.com/@africas_talking" target="_blank">TikTok</a>
+            
+                <a href="https://join.slack.com/t/africastalking/shared_invite/zt-38sb51cab-QdjmqAkVrUjuDwnEeuUFrg" target="_blank">Slack</a>
+            
+        </nav>
+   
+  
+    
+<!-- LinkedIn Code -->
+<script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+    _linkedin_partner_id = "4142660";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    </script><script type="text/javascript">
+    (function(l) {
+    if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+    window.lintrk.q=[]}
+    var s = document.getElementsByTagName("script")[0];
+    var b = document.createElement("script");
+    b.type = "text/javascript";b.async = true;
+    b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+    s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=4142660&fmt=gif" />
+</noscript>
+<!-- End LinkedIn Code -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4L29FT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Meta Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '289767037505403');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=289767037505403&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+<!-- Twitter conversion tracking base code and event code -->
+<script>
+    !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+    
+    },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+    
+    a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+    
+    twq('config','o516o');
+    
+    twq('event', 'tw-o516o-obux5');
+    
+</script>
+<!-- End Twitter conversion tracking base code and event code -->
+    
+
+                                                            
+<script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};var o=document.createElement("script");o.type="text/javascript",o.async=!0,o.src=i+"?sdkid="+e+"&lib="+t;var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+    
+      ttq.load('CPEO71BC77UCF4LD92T0');
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+                                                              
+<script>
+    window.onTurnstileLoad = function () {};
+    turnstile.ready(function () {
+        turnstile.render('#turnstile-container', {
+            sitekey: '0x4AAAAAAABVXqfHB2J3qqKD',
+            callback: function (token) {
+                document.getElementById('cf-turnstile-response').value = token;
+            },
+            'error-callback': function () {
+                console.error('Turnstile failed to load or validate.');
+            }
+        });
+    });
+</script>
+    <style>
+        footer:after{
+            content:"Africa's Talking. All rights reserved. © 2025";
+            height: 1px;
+            display: block;
+            position: absolute;
+            bottom: 100px;
+            background-color: #ffffff2b;
+            text-align: center;
+            line-height: 45px;
+            color: #ffffff80;
+            font-size: 10px;
+            font-family: "Montserrat", sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</footer>
+</body>
+</html>

@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Call conferencing - Add people to a call efficiently | Africa’s Talking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Catch up on meetings with this call conferencing feature. It has a variety of features for example call recording that boost the experience of the call.">
+    <link rel="icon" href="../img/favicons/favicon-16x16.png" type="image/png" size="16x16">
+    <link rel="icon" href="../img/favicons/favicon-32x32.png" type="image/png" size="32x32">
+    <link rel="icon" href="../img/favicons/favicon-96x96.png" type="image/png" size="96x96">
+    
+		<meta name="theme-color" content="#fc9206">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/3.0.1/js.cookie.min.js" 
+        integrity="sha512-wT7uPE7tOP6w4o28u1DN775jYjHQApdBnib5Pho4RB0Pgd9y7eSkAV1BTqQydupYDB9GBhTcQQzyNMPMV3cAew==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    </script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,500,600" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../stylesheets/callConference.min.css">
+    
+    
+        <script type="text/javascript" src="../javascripts/voice_charges.js"></script>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+        
+            <script>
+    (function (i, s, o, g, r, a, m) {
+    i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+        (i[r].q = i[r].q || []).push(arguments)
+    }, i[r].l = 1 * new Date(); a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-76351642-1', 'auto');
+    ga('create', 'UA-173274110-1', 'auto', 'webDash');
+    ga('send', 'pageview');
+    ga('webDash.send', 'pageview');
+</script>
+
+<script type="text/javascript">
+    (function (e, t) {
+        var n = e.amplitude || { _q: [], _iq: {} }; var r = t.createElement("script")
+            ; r.type = "text/javascript"; r.async = true
+            ; r.src = "https://cdn.amplitude.com/libs/amplitude-4.5.2-min.gz.js"
+            ; r.onload = function () {
+                if (e.amplitude.runQueuedFunctions) {
+                    e.amplitude.runQueuedFunctions()
+                } else {
+                    console.log("[Amplitude] Error: could not load SDK")
+                }
+            }
+            ; var i = t.getElementsByTagName("script")[0]; i.parentNode.insertBefore(r, i)
+            ; function s(e, t) {
+            e.prototype[t] = function () {
+                this._q.push([t].concat(Array.prototype.slice.call(arguments, 0))); return this
+            }
+            }
+        var o = function () { this._q = []; return this }
+            ; var a = ["add", "append", "clearAll", "prepend", "set", "setOnce", "unset"]
+            ; for (var u = 0; u < a.length; u++) { s(o, a[u]) } n.Identify = o; var c = function () {
+            this._q = []
+                ; return this
+            }
+            ; var l = ["setProductId", "setQuantity", "setPrice", "setRevenueType", "setEventProperties"]
+            ; for (var p = 0; p < l.length; p++) { s(c, l[p]) } n.Revenue = c
+            ; var d = ["init", "logEvent", "logRevenue", "setUserId", "setUserProperties", "setOptOut",
+                "setVersionName", "setDomain", "setDeviceId", "setGlobalUserProperties", "identify",
+                "clearUserProperties", "setGroup", "logRevenueV2", "regenerateDeviceId", "logEventWithTimestamp",
+                "logEventWithGroups", "setSessionId", "resetSessionId"]
+            ; function v(e) {
+                function t(t) {
+                e[t] = function () {
+                    e._q.push([t].concat(Array.prototype.slice.call(arguments, 0)))
+                }
+                }
+                for (var n = 0; n < d.length; n++) { t(d[n]) }
+            } v(n); n.getInstance = function (e) {
+                e = (!e || e.length === 0 ? "$default_instance" : e).toLowerCase()
+                    ; if (!n._iq.hasOwnProperty(e)) { n._iq[e] = { _q: [] }; v(n._iq[e]) } return n._iq[e]
+            }
+            ; e.amplitude = n
+    })(window, document);
+
+    amplitude.getInstance().init("020683e4bf07b8dafbc2de739f50d56d");
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+    !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () {
+            n.callMethod ?
+            n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+        n.queue = []; t = b.createElement(e); t.async = !0;
+        t.src = v; s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '560882297725738');
+    fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=560882297725738&ev=PageView&noscript=1" /></noscript>
+<!-- End Facebook Pixel Code -->
+
+        
+
+        
+            <script>
+    window.intercomSettings = {
+        app_id: "zqbvfqge"
+    };
+</script>
+<script>
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', intercomSettings); } else { var d = document; var i = function () { i.c(arguments) }; i.q = []; i.c = function (args) { i.q.push(args) }; w.Intercom = i; function l() { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/zqbvfqge'; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); } if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })()
+</script>
+
+        
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-168800472-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-168800472-1');
+        </script>
+
+        <!-- Google tag Analytics 4 (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-KWKXV8R8CC');
+        </script>
+
+        <!-- Global site tag (gtag.js) - Google Ads: 925429926 -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-925429926"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-925429926');
+        </script>
+
+        
+
+        <script type="text/javascript" data-page='callConference' data-hasPricing='true' src="../javascripts/amplitude.js"></script>
+
+        <script type="text/javascript">
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "p1fy0tpkfi");
+        </script>
+        
+    
+ 
+    <script type="text/javascript" data-page='callConference' src="../javascripts/main.js"></script>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KWKXV8R8CC');
+</script>
+
+<body>
+    <div class="site-meta">
+    
+        <article class="text">
+            <h3>Important Notice: New Billing Structure and Terms of Service Update</h3>
+            <p>We are writing to announce several significant and positive updates to our platform, including revised Terms of Service, a new billing and invoicing system and revised product request process.</p>
+        </article>
+        <article class="image">
+            <a href="https://status.africastalking.com/incidents/11rpwtkkxnm4" target="_blank" class="orange button">
+                Read More Here
+            </a>
+        </article>
+    
+</div>
+<header>
+    <a href="../index.html" class="logo">
+    </a>
+    <nav>
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Product</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="../airtime.html" target="_self">Airtime</a>
+                    
+                        <a href="../chat.html" target="_self">Chat</a>
+                    
+                        <a href="../sms.html" target="_self">SMS</a>
+                    
+                        <a href="../ussd.html" target="_self">USSD</a>
+                    
+                        <a href="../voice.html" target="_self">Voice</a>
+                    
+                        <a href="../mobiledata.html" target="_self">Mobile Data</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="../pricing.html" target="_self">Pricing</a>
+            
+        
+            
+                <a href="../marketplace.html" target="_self">Marketplace</a>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Developers</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                    
+                        <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">About Us</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="../blog.html" target="_self">Blog</a>
+                    
+                        <a href="../about.html" target="_self">Our Story</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+            
+        
+            <span class="dropdown">
+                <a data-toggle="dropdown">
+                    <svg width="24" height="24" viewBox="0 0 24 24" focusable="false" id="i18n_icon">
+                        <path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path>
+                    </svg>
+                </a>                
+                <ul class="dropdown-menu">
+                    <a href="conference@lang=en.html">English (EN)</a>
+                    <!-- <a href="?lang=sw">Swahili (SW)</a>
+                    <a href="?lang=fr">French (FR)</a> -->
+                </ul>
+            </span>
+         
+            <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+        
+        
+        <a id="sidebar_toggle">☰</a>
+    </nav>
+</header>
+<nav class="sidebar">
+    <a class="close">Close<i>✖</i></a>
+    
+        
+            <span class="sub-menu">
+                <a>Product</a>
+                
+                <ul class="menu">
+                
+                    <a href="../airtime.html" target="_self">Airtime</a>
+                
+                    <a href="../chat.html" target="_self">Chat</a>
+                
+                    <a href="../sms.html" target="_self">SMS</a>
+                
+                    <a href="../ussd.html" target="_self">USSD</a>
+                
+                    <a href="../voice.html" target="_self">Voice</a>
+                
+                    <a href="../mobiledata.html" target="_self">Mobile Data</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="../pricing.html" target="_self">Pricing</a>
+        
+    
+        
+            <a href="../marketplace.html" target="_self">Marketplace</a>
+        
+    
+        
+            <span class="sub-menu">
+                <a>Developers</a>
+                
+                <ul class="menu">
+                
+                    <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                
+                    <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <span class="sub-menu">
+                <a>About Us</a>
+                
+                <ul class="menu">
+                
+                    <a href="../blog.html" target="_self">Blog</a>
+                
+                    <a href="../about.html" target="_self">Our Story</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+        
+    
+     
+        <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+    
+</nav>
+<script >
+    function handleToggle() {
+        const fnClick = (event) => {
+            if (event.target.matches('.avatar')) {
+                document.querySelector('#toggleDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleDropdown')?.classList.add('hidden');
+            }
+
+            if (event.target.matches('.sm-avatar')) {
+                document.querySelector('#toggleSideDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleSideDropdown')?.classList.add('hidden');
+            }
+        };
+        
+        document.addEventListener('click', fnClick);
+    };
+
+    document.addEventListener('DOMContentLoaded', (event) => {
+        handleToggle();
+    });
+    
+</script>
+<section id="cookie_consent" class="hidden">
+    <div class="message">
+        We use cookies and similar technologies to improve your experience on our site. To learn more about this, view our
+        <a class="link" href="../privacy_policy.html" target="_blank">Privacy Policy</a>
+    </div>
+    <div class="buttons">
+        <a id="accept_btn" class="btn" href="javascript:void(0)">Got it!</a>
+    </div>
+</section>
+<script>
+const storageType = localStorage;
+const consentPropertyName = 'cookie_consent';
+
+const showPopup = () => !storageType.getItem(consentPropertyName);
+const saveToStorage = () => storageType.setItem(consentPropertyName, 'accept');
+
+window.addEventListener("load", () => {
+    const cookiePopup = document.getElementById('cookie_consent');
+    const acceptBtn = document.getElementById('accept_btn');
+
+    const acceptFn = event => {
+        saveToStorage();
+        cookiePopup.classList.add('hidden');
+    };
+
+    acceptBtn.addEventListener('click', acceptFn);
+
+    if (showPopup()) {
+        setTimeout(() => {
+            cookiePopup.classList.remove('hidden');
+        }, 20);
+    }
+
+});
+</script>
+    <section class="banner">
+        <article class="text">
+            <h2>Call Conferencing</h2>
+            <p>
+                By using our offline call conferencing feature, you can manage meetings or catchups with your team or client on a single call.
+            </p>
+            <div class="buttons">
+                <a target="_blank" href="https://account.africastalking.com/auth/register/" class="button green">Start
+                    Building</a>
+                <a target="_blank" href="https://africastalking.com/cdn-cgi/l/email-protection#2c5a43454f496c4d4a5e454f4d5f584d404745424b024f4341" class="link">Talk to an expert</a>
+            </div>
+        </article>
+        <article class="image">
+            <img src="../img/callConference/banner.png">
+        </article>
+    </section>
+    <section class="products">
+        <h3>Product Overview</h3>
+        <article class="product_grid">
+            <div class="product_column">
+                <article class="product_card">
+                    <div class="image">
+                        <img src="../img/callConference/mute.png">
+                    </div>
+                    <div class="content">
+                        <h4>Mute</h4>
+                        <p>Depending on the needs of the call, you will have the option of muting a member so they are silent for all members in
+                        the call. You can also mute a person so that they are silent to select participants</p>
+                    </div>
+                </article>
+            </div>
+            <div class="product_column">
+                <article class="product_card">
+                    <div class="image">
+                        <img src="../img/callConference/recording.png">
+                    </div>
+                    <div class="content">
+                        <h4>Call Recording</h4>
+                        <p>
+                            You can choose to record a call, which will be saved in .mp3 format and accessible after the meeting ends. This works
+                            well for use cases such as quality control and training purposes
+                        </p>
+                    </div>
+                </article>
+            </div>
+            <div class="product_column">
+                <article class="product_card">
+                    <div class="image">
+                        <img src="../img/callConference/waiting.png">
+                    </div>
+                    <div class="content">
+                        <h4>Waiting Music</h4>
+                        <p>
+                            The first person to join the call can have background music playing as they wait for other participants to join the
+                            call. The music stops as soon as the 2nd member joins
+                        </p>
+                    </div>
+                </article>
+            </div>
+            <div class="product_column">
+                <article class="product_card">
+                    <div class="image">
+                        <img src="../img/callConference/numbers.png">
+                    </div>
+                    <div class="content">
+                        <h4>Local Numbers</h4>
+                        <p>
+                            Get local numbers depending on the location of your call participants. Local numbers with local charges in Kenya,
+                            Uganda, Nigeria and South Africa
+                        </p>
+                    </div>
+                </article>
+            </div>
+            <div class="product_column">
+                <article class="product_card">
+                    <div class="image">
+                        <img src="../img/callConference/capacity.png">
+                    </div>
+                    <div class="content">
+                        <h4>Large Capacity</h4>
+                        <p>
+                            Offering a large capacity of up to 30 members on one call. This is sufficient for most meetings and trainings that can
+                            be offered on a call
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </article>
+    </section>
+    <section class="features">
+        <object class="section_icon" type="image/svg+xml" data="../img/section_icon.svg"></object>
+        <h3>Features</h3>
+        <div class="container">
+            <article>
+                <img src="../img/callConference/catchups.png" />
+                <div class="content">
+                    <h4>Meetings/Catchups</h4>
+                    <p>This is a great way to bring your meetings offline! At times, the participants of a meeting might not have access to the
+                    internet or an internet-enabled phone. This allows them to join meetings from wherever they are!</p>
+                </div>
+            </article>
+            <article>
+                <img src="../img/callConference/call_center.png" />
+                <div class="content">
+                    <h4>Call-center coaching</h4>
+                    <p>People call into call centers because they expect a prompt response. Once in a while, a query will come in that the
+                    agent on the call can’t answer. A supervisor can use call conferencing to call in and direct the agent until they answer
+                    the client sufficiently</p>
+                </div>
+            </article>
+            <article>
+                <img src="../img/callConference/trainings.png" />
+                <div class="content">
+                    <h4>Trainings/Classes</h4>
+                    <p>Call conferencing presents a great opportunity for trainings and classes as the participants don’t need to have high end
+                    phones or a laptop to join. This increases the reach and makes resources accessible to most individuals.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="pricing" id="pricing">
+	<h3>Pricing</h3>
+	<span class="dropdown basic tabmenu button">
+		<a data-toggle="dropdown">Kenya</a>
+		<ul class="dropdown-menu toggle">
+			<a data-tab="kenya">Kenya</a>
+			<a data-tab="uganda">Uganda</a>
+			<a data-tab="nigeria">Nigeria</a>
+			<a data-tab="south_africa">South Africa</a>
+			<a data-tab="tanzania">Tanzania</a>
+			<!-- <a data-tab="senegal">Senegal</a> -->
+		</ul>
+	</span>
+	<article class="table tabs">
+		<div class="kenya tab  show">
+			<span>
+				<h3>Phone Numbers</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Deposit</th>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular (Safaricom and Airtel)
+								</td>
+								<td>
+									0
+								</td>
+								<td>
+									KES 5,000 + 16% VAT
+								</td>
+								<td>
+									KES 2,000 + 16% VAT
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Toll Free (800 series) (Safaricom only)
+								</td>
+								<td>
+									KES 50,000
+								</td>
+								<td>
+									KES 20,000 + 16% VAT
+								</td>
+								<td>
+									KES 15,000 + 16% VAT
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Premium Rated (Safaricom only)
+								</td>
+								<td>
+									0
+								</td>
+								<td>
+									KES 20,000 + 16% VAT
+								</td>
+								<td>
+									KES 15,000 + 16% VAT
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Local Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per minute</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular Incoming
+								</td>
+								<td>
+									KES 0.50
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing
+								</td>
+								<td>
+									KES 2.50
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Outgoing
+								</td>
+								<td>
+									KES 0.25
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Toll Free Incoming
+								</td>
+								<td>
+									KES 2.50
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Call Conference
+								</td>
+								<td>
+									KES 0.50
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Text to Speech Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per character</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Google TTS Standard
+								</td>
+								<td>
+									USD 0.000008
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google TTS Wavenet
+								</td>
+								<td>
+									USD 0.000032
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google Chirp 3
+								</td>
+								<td>
+									USD 0.00006
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Calls per second (CPS) Pricing</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Calls per second</th>
+						<th>Monthly cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									1
+								</td>
+								<td>
+									KES 0
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									2
+								</td>
+								<td>
+									KES 3,000 + 16% VAT
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									3
+								</td>
+								<td>
+									KES 6,000 + 16% VAT
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									4
+								</td>
+								<td>
+									KES 9,000 + 16% VAT
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									5
+								</td>
+								<td>
+									KES 12,000 + 16% VAT
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<!-- <span>
+				<h3>International Charges</h3>
+				<div class="container">
+					<article class="dropdown">
+						<input type="text" name="zoneSearch" id="zoneSearchInput" placeholder="Enter country name">
+						<select id="countrySelect" class="dropdown-menu toggle" multiple size="12"></select>
+					</article>
+					<table>
+						<thead>
+							<th>Cost per minute</th>
+						</thead>
+						<tbody>
+							<tr>
+								<td id="internationalPrice">-- Please select a country from the list --</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</span> -->
+		</div>
+		<div class="uganda tab">
+			<span>
+				<h3>Phone Numbers</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular (32,31,200 series)
+								</td>
+								<td>
+									UGX 200,000
+								</td>
+								<td>
+									UGX 40,000
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Toll Free (800 series)
+								</td>
+								<td>
+									UGX 200,000
+								</td>
+								<td>
+									Ugx 40,000
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Local Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per minute</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular Incoming
+								</td>
+								<td>
+									UGX 45
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing
+								</td>
+								<td>
+									UGX 290
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Toll Free Incoming from MTN
+								</td>
+								<td>
+									UGX 180
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Toll Free Incoming from other networks
+								</td>
+								<td>
+									UGX 270
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Call Conference
+								</td>
+								<td>
+									UGX 10
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Incoming
+								</td>
+								<td>
+									UGX 35
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Outgoing	
+								</td>
+								<td>
+									UGX 35
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Trunk
+								</td>
+								<td>
+									UGX 45
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Text to Speech Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per character</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Google TTS Standard
+								</td>
+								<td>
+									USD 0.000008
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google TTS Wavenet
+								</td>
+								<td>
+									USD 0.000032
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google Chirp 3
+								</td>
+								<td>
+									USD 0.00006
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="nigeria tab">
+			<span>
+				<h3>Phone Numbers</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular
+								</td>
+								<td>
+									Free
+								</td>
+								<td>
+									NGN 5,000 + 7.5% VAT
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Local Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per minute</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular Incoming
+								</td>
+								<td>
+									NGN 3.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing
+								</td>
+								<td>
+									NGN 15.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Incoming
+								</td>
+								<td>
+									NGN 3.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Outgoing
+								</td>
+								<td>
+									NGN 3.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Trunk
+								</td>
+								<td>
+									NGN 3.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Call Conference
+								</td>
+								<td>
+									NGN 1.00
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Text to Speech Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per character</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Google TTS Standard
+								</td>
+								<td>
+									USD 0.000008
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google TTS Wavenet
+								</td>
+								<td>
+									USD 0.000032
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google Chirp 3
+								</td>
+								<td>
+									USD 0.00006
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Calls per second (CPS) Pricing</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Calls per second</th>
+						<th>Monthly cost</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									5
+								</td>
+								<td>
+									NGN 25,000 + 7.5% VAT
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									10
+								</td>
+								<td>
+									NGN 50,000 + 7.5% VAT
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>International Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per minute</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular Outgoing To: USA, China, India, Thailand, Greece, Poland, UK
+								</td>
+								<td>
+									NGN 15.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing To: Australia, Indonesia, New Zealandng 
+								</td>
+								<td>
+									NGN 22.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing To: UAE
+								</td>
+								<td>
+									NGN 30.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing to: Kenya
+								</td>
+								<td>
+									NGN 50.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing To: Ghana
+								</td>
+								<td>
+									NGN 65.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Outgoing
+								</td>
+								<td>
+									NGN 3.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Incoming
+								</td>
+								<td>
+									NGN 3.00
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Incoming
+								</td>
+								<td>
+									NGN 3.00
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="south_africa tab">
+			<span>
+				<h3>Phone Numbers</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Set Up</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular
+								</td>
+								<td>
+									ZAR 0
+								</td>
+								<td>
+									ZAR 25
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Local Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per minute</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Incoming Calls
+								</td>
+								<td>
+									ZAR 0.0017
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Outgoing Calls
+								</td>
+								<td>
+									ZAR 0.46
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Outgoing
+								</td>
+								<td>
+									ZAR 0.05
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Call Conference
+								</td>
+								<td>
+									ZAR 0.09
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<div class="tanzania tab">
+			<span>
+				<h3>Phone Numbers</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Deposit</th>
+						<th>Set Up(one-off)</th>
+						<th>Monthly Maintenance</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Airtel
+								</td>
+								<td>
+									0
+								</td>
+								<td>
+									TZS 100,000 + 18% VAT
+								</td>
+								<td>
+									TZS 35,000 + 18% VAT
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Toll-Free
+								</td>
+								<td>
+										TZS 170,000 +1 8% VAT
+								</td>
+								<td>
+									TZS 100,000 + 18% VAT
+								</td>
+								<td>
+									TZS 35,000 + 18% VAT
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Local Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per minute</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Regular Incoming
+								</td>
+								<td>
+									TZS 17
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Regular Outgoing
+								</td>
+								<td>
+									TZS 60
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Incoming
+								</td>
+								<td>
+									TZS 4.30
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Outgoing
+								</td>
+								<td>
+									TZS 4.30
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									SIP Trunk
+								</td>
+								<td>
+									TZS 8.61
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Call Conference
+								</td>
+								<td>
+									TZS 8.61
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Toll-Free Incoming
+								</td>
+								<td>
+									TZS 200
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+			<span>
+				<h3>Text to Speech Charges</h3>
+				<h4></h4>
+				<table>
+					<thead>
+						<th>Type</th>
+						<th>Cost per character</th>
+					</thead>
+					<tbody>
+						
+							<tr>
+								<td>
+									Google TTS Standard
+								</td>
+								<td>
+									USD 0.000008
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google TTS Wavenet
+								</td>
+								<td>
+									USD 0.000032
+								</td>
+							</tr>
+							
+							<tr>
+								<td>
+									Google Chirp 3
+								</td>
+								<td>
+									USD 0.00006
+								</td>
+							</tr>
+							
+					</tbody>
+				</table>
+			</span>
+		</div>
+		<!-- <div class="senegal tab">
+			<h3>Phone Numbers</h3>
+			<table>
+				<thead>
+					<th>Type</th>
+					<th>Set Up Fees</th>
+					<th>Monthly Fees</th>
+					<th>Per Minute Cost</th>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Regular</td>
+						<td>FCFA (XOF) 750,000 (One Off)</td>
+						<td>FCFA (XOF) 78,000</td>
+						<td>FCFA (XOF) 70</td>
+					</tr>
+				</tbody>
+			</table>
+			<br /><br />
+			<h3>Local Charges</h3>
+			<table>
+				<thead>
+					<th>Type</th>
+					<th>Cost per minute</th>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Regular Incoming</td>
+						<td>FCFA (XOF) 0.00</td>
+					</tr>
+					<tr>
+						<td>Regular Outgoing</td>
+						<td>FCFA (XOF) 70.00</td>
+					</tr>
+					<tr>
+						<td>SIP Incoming</td>
+						<td>FCFA (XOF) 1.25</td>
+					</tr>
+					<tr>
+						<td>SIP Outgoing</td>
+						<td>FCFA (XOF) 1.25</td>
+					</tr>
+					<tr>
+						<td>SIP Trunk</td>
+						<td>FCFA (XOF) 2.50</td>
+					</tr>
+					<tr>
+						<td>Call Conference</td>
+						<td>FCFA (XOF) 2.50</td>
+					</tr>
+				</tbody>
+			</table>
+			<br /><br />
+			<h3>Text to Speech Charges</h3>
+			<table>
+				<thead>
+					<th>Type</th>
+					<th>Cost per character</th>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Google TTS Standard</td>
+						<td>FCFA (XOF) 0.003</td>
+					</tr>
+					<tr>
+						<td>Google TTS Wavenet</td>
+						<td>FCFA (XOF) 0.01</td>
+					</tr>
+				</tbody>
+			</table>
+			<br /><br />
+		</div> -->
+	</article>
+</section>
+	<section class="sign_up">
+    <object class="section_pattern" type="image/svg+xml" data="../img/section_pattern.svg"></object>
+    <article>
+        <h3>Ready to get started?</h3>
+        
+            <a class="orange button" target="_blank" href="https://account.africastalking.com/auth/register/">Yes, Sign me up!</a>
+        
+    </article>
+</section>
+    <footer>
+    
+        <nav class="">
+            <h4>PRODUCTS</h4>
+            
+                <a href="../sms.html" target="_self">SMS</a>
+            
+                <a href="../ussd.html" target="_self">USSD</a>
+            
+                <a href="../voice.html" target="_self">Voice</a>
+            
+                <a href="../airtime.html" target="_self">Airtime</a>
+            
+                <a href="../mobiledata.html" target="_self">Mobile Data</a>
+            
+                <a href="../chat.html" target="_self">Chat</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>RESOURCES</h4>
+            
+                <a href="http://help.africastalking.com/" target="_blank">Support</a>
+            
+                <a href="https://developers.africastalking.com/" target="_blank">Developers</a>
+            
+                <a href="https://github.com/AfricasTalkingLtd" target="_blank">Github</a>
+            
+                <a href="https://status.africastalking.com/" target="_blank">Status</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>COMPANY</h4>
+            
+                <a href="../about.html" target="_self">Our Story</a>
+            
+                <a href="../about/index.html#contactus" target="_self">Contact Us</a>
+            
+                <a href="../careers.html" target="_self">Careers</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>LEGAL</h4>
+            
+                <a href="../terms_of_service.html" target="_self">Terms of Service</a>
+            
+                <a href="../privacy_policy.html" target="_self">Privacy Policy</a>
+            
+                <a href="../service_level_agreement.html" target="_self">Service Level Agreement</a>
+            
+                <a href="../code_of_conduct.html" target="_self">Code of Conduct</a>
+            
+                <a href="../marketplace/terms_of_service.html" target="_self">Marketplace Terms of Service</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>FIND US</h4>
+            
+                <a href="https://www.facebook.com/africastalking/" target="_blank">Facebook</a>
+            
+                <a href="https://twitter.com/Africastalking/" target="_blank">Twitter</a>
+            
+                <a href="https://www.instagram.com/africastalking" target="_blank">Instagram</a>
+            
+                <a href="https://www.linkedin.com/company/africa&#39;s-talking-ltd" target="_blank">LinkedIn</a>
+            
+                <a href="https://www.youtube.com/channel/UCqzHjklPY_mis5xhp9YtAeg/" target="_blank">YouTube</a>
+            
+                <a href="https://www.tiktok.com/@africas_talking" target="_blank">TikTok</a>
+            
+                <a href="https://join.slack.com/t/africastalking/shared_invite/zt-38sb51cab-QdjmqAkVrUjuDwnEeuUFrg" target="_blank">Slack</a>
+            
+        </nav>
+   
+  
+    
+<!-- LinkedIn Code -->
+<script data-cfasync="false" src="../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+    _linkedin_partner_id = "4142660";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    </script><script type="text/javascript">
+    (function(l) {
+    if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+    window.lintrk.q=[]}
+    var s = document.getElementsByTagName("script")[0];
+    var b = document.createElement("script");
+    b.type = "text/javascript";b.async = true;
+    b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+    s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=4142660&fmt=gif" />
+</noscript>
+<!-- End LinkedIn Code -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4L29FT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Meta Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '289767037505403');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=289767037505403&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+<!-- Twitter conversion tracking base code and event code -->
+<script>
+    !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+    
+    },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+    
+    a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+    
+    twq('config','o516o');
+    
+    twq('event', 'tw-o516o-obux5');
+    
+</script>
+<!-- End Twitter conversion tracking base code and event code -->
+    
+
+                                                            
+<script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};var o=document.createElement("script");o.type="text/javascript",o.async=!0,o.src=i+"?sdkid="+e+"&lib="+t;var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+    
+      ttq.load('CPEO71BC77UCF4LD92T0');
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+                                                              
+<script>
+    window.onTurnstileLoad = function () {};
+    turnstile.ready(function () {
+        turnstile.render('#turnstile-container', {
+            sitekey: '0x4AAAAAAABVXqfHB2J3qqKD',
+            callback: function (token) {
+                document.getElementById('cf-turnstile-response').value = token;
+            },
+            'error-callback': function () {
+                console.error('Turnstile failed to load or validate.');
+            }
+        });
+    });
+</script>
+    <style>
+        footer:after{
+            content:"Africa's Talking. All rights reserved. © 2025";
+            height: 1px;
+            display: block;
+            position: absolute;
+            bottom: 100px;
+            background-color: #ffffff2b;
+            text-align: center;
+            line-height: 45px;
+            color: #ffffff80;
+            font-size: 10px;
+            font-family: "Montserrat", sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</footer>
+</body>
+</html>

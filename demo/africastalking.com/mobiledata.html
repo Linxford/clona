@@ -1,0 +1,4091 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mobile Data API – Disburse bundles in bulk to your users | Africa’s Talking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Distribute bundles dynamically and securely to your users across mobile service providers across Africa, earning discounts in the process.">
+    <link rel="icon" href="img/favicons/favicon-16x16.png" type="image/png" size="16x16">
+    <link rel="icon" href="img/favicons/favicon-32x32.png" type="image/png" size="32x32">
+    <link rel="icon" href="img/favicons/favicon-96x96.png" type="image/png" size="96x96">
+    
+		<meta name="theme-color" content="#40A161">
+	
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/3.0.1/js.cookie.min.js" 
+        integrity="sha512-wT7uPE7tOP6w4o28u1DN775jYjHQApdBnib5Pho4RB0Pgd9y7eSkAV1BTqQydupYDB9GBhTcQQzyNMPMV3cAew==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    </script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,500,600" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheets/mobiledata.min.css">
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+        
+            <script>
+    (function (i, s, o, g, r, a, m) {
+    i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+        (i[r].q = i[r].q || []).push(arguments)
+    }, i[r].l = 1 * new Date(); a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-76351642-1', 'auto');
+    ga('create', 'UA-173274110-1', 'auto', 'webDash');
+    ga('send', 'pageview');
+    ga('webDash.send', 'pageview');
+</script>
+
+<script type="text/javascript">
+    (function (e, t) {
+        var n = e.amplitude || { _q: [], _iq: {} }; var r = t.createElement("script")
+            ; r.type = "text/javascript"; r.async = true
+            ; r.src = "https://cdn.amplitude.com/libs/amplitude-4.5.2-min.gz.js"
+            ; r.onload = function () {
+                if (e.amplitude.runQueuedFunctions) {
+                    e.amplitude.runQueuedFunctions()
+                } else {
+                    console.log("[Amplitude] Error: could not load SDK")
+                }
+            }
+            ; var i = t.getElementsByTagName("script")[0]; i.parentNode.insertBefore(r, i)
+            ; function s(e, t) {
+            e.prototype[t] = function () {
+                this._q.push([t].concat(Array.prototype.slice.call(arguments, 0))); return this
+            }
+            }
+        var o = function () { this._q = []; return this }
+            ; var a = ["add", "append", "clearAll", "prepend", "set", "setOnce", "unset"]
+            ; for (var u = 0; u < a.length; u++) { s(o, a[u]) } n.Identify = o; var c = function () {
+            this._q = []
+                ; return this
+            }
+            ; var l = ["setProductId", "setQuantity", "setPrice", "setRevenueType", "setEventProperties"]
+            ; for (var p = 0; p < l.length; p++) { s(c, l[p]) } n.Revenue = c
+            ; var d = ["init", "logEvent", "logRevenue", "setUserId", "setUserProperties", "setOptOut",
+                "setVersionName", "setDomain", "setDeviceId", "setGlobalUserProperties", "identify",
+                "clearUserProperties", "setGroup", "logRevenueV2", "regenerateDeviceId", "logEventWithTimestamp",
+                "logEventWithGroups", "setSessionId", "resetSessionId"]
+            ; function v(e) {
+                function t(t) {
+                e[t] = function () {
+                    e._q.push([t].concat(Array.prototype.slice.call(arguments, 0)))
+                }
+                }
+                for (var n = 0; n < d.length; n++) { t(d[n]) }
+            } v(n); n.getInstance = function (e) {
+                e = (!e || e.length === 0 ? "$default_instance" : e).toLowerCase()
+                    ; if (!n._iq.hasOwnProperty(e)) { n._iq[e] = { _q: [] }; v(n._iq[e]) } return n._iq[e]
+            }
+            ; e.amplitude = n
+    })(window, document);
+
+    amplitude.getInstance().init("020683e4bf07b8dafbc2de739f50d56d");
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+    !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () {
+            n.callMethod ?
+            n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+        n.queue = []; t = b.createElement(e); t.async = !0;
+        t.src = v; s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '560882297725738');
+    fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=560882297725738&ev=PageView&noscript=1" /></noscript>
+<!-- End Facebook Pixel Code -->
+
+        
+
+        
+            <script>
+    window.intercomSettings = {
+        app_id: "zqbvfqge"
+    };
+</script>
+<script>
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', intercomSettings); } else { var d = document; var i = function () { i.c(arguments) }; i.q = []; i.c = function (args) { i.q.push(args) }; w.Intercom = i; function l() { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/zqbvfqge'; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); } if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })()
+</script>
+
+        
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-168800472-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-168800472-1');
+        </script>
+
+        <!-- Google tag Analytics 4 (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-KWKXV8R8CC');
+        </script>
+
+        <!-- Global site tag (gtag.js) - Google Ads: 925429926 -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-925429926"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-925429926');
+        </script>
+
+        
+
+        <script type="text/javascript" data-page='mobiledata' data-hasPricing='true' src="javascripts/amplitude.js"></script>
+
+        <script type="text/javascript">
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "p1fy0tpkfi");
+        </script>
+        
+    
+ 
+    <script type="text/javascript" data-page='mobiledata' src="javascripts/main.js"></script>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KWKXV8R8CC');
+</script>
+<body>
+    <div class="site-meta">
+    
+        <article class="text">
+            <h3>Important Notice: New Billing Structure and Terms of Service Update</h3>
+            <p>We are writing to announce several significant and positive updates to our platform, including revised Terms of Service, a new billing and invoicing system and revised product request process.</p>
+        </article>
+        <article class="image">
+            <a href="https://status.africastalking.com/incidents/11rpwtkkxnm4" target="_blank" class="orange button">
+                Read More Here
+            </a>
+        </article>
+    
+</div>
+<header>
+    <a href="index.html" class="logo">
+    </a>
+    <nav>
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Product</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="airtime.html" target="_self">Airtime</a>
+                    
+                        <a href="chat.html" target="_self">Chat</a>
+                    
+                        <a href="sms.html" target="_self">SMS</a>
+                    
+                        <a href="ussd.html" target="_self">USSD</a>
+                    
+                        <a href="voice.html" target="_self">Voice</a>
+                    
+                        <a href="mobiledata.html" target="_self">Mobile Data</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="pricing.html" target="_self">Pricing</a>
+            
+        
+            
+                <a href="marketplace.html" target="_self">Marketplace</a>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Developers</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                    
+                        <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">About Us</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="blog.html" target="_self">Blog</a>
+                    
+                        <a href="about.html" target="_self">Our Story</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+            
+        
+            <span class="dropdown">
+                <a data-toggle="dropdown">
+                    <svg width="24" height="24" viewBox="0 0 24 24" focusable="false" id="i18n_icon">
+                        <path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path>
+                    </svg>
+                </a>                
+                <ul class="dropdown-menu">
+                    <a href="mobiledata@lang=en.html">English (EN)</a>
+                    <!-- <a href="?lang=sw">Swahili (SW)</a>
+                    <a href="?lang=fr">French (FR)</a> -->
+                </ul>
+            </span>
+         
+            <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+        
+        
+        <a id="sidebar_toggle">☰</a>
+    </nav>
+</header>
+<nav class="sidebar">
+    <a class="close">Close<i>✖</i></a>
+    
+        
+            <span class="sub-menu">
+                <a>Product</a>
+                
+                <ul class="menu">
+                
+                    <a href="airtime.html" target="_self">Airtime</a>
+                
+                    <a href="chat.html" target="_self">Chat</a>
+                
+                    <a href="sms.html" target="_self">SMS</a>
+                
+                    <a href="ussd.html" target="_self">USSD</a>
+                
+                    <a href="voice.html" target="_self">Voice</a>
+                
+                    <a href="mobiledata.html" target="_self">Mobile Data</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="pricing.html" target="_self">Pricing</a>
+        
+    
+        
+            <a href="marketplace.html" target="_self">Marketplace</a>
+        
+    
+        
+            <span class="sub-menu">
+                <a>Developers</a>
+                
+                <ul class="menu">
+                
+                    <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                
+                    <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <span class="sub-menu">
+                <a>About Us</a>
+                
+                <ul class="menu">
+                
+                    <a href="blog.html" target="_self">Blog</a>
+                
+                    <a href="about.html" target="_self">Our Story</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+        
+    
+     
+        <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+    
+</nav>
+<script >
+    function handleToggle() {
+        const fnClick = (event) => {
+            if (event.target.matches('.avatar')) {
+                document.querySelector('#toggleDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleDropdown')?.classList.add('hidden');
+            }
+
+            if (event.target.matches('.sm-avatar')) {
+                document.querySelector('#toggleSideDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleSideDropdown')?.classList.add('hidden');
+            }
+        };
+        
+        document.addEventListener('click', fnClick);
+    };
+
+    document.addEventListener('DOMContentLoaded', (event) => {
+        handleToggle();
+    });
+    
+</script>
+<section id="cookie_consent" class="hidden">
+    <div class="message">
+        We use cookies and similar technologies to improve your experience on our site. To learn more about this, view our
+        <a class="link" href="privacy_policy.html" target="_blank">Privacy Policy</a>
+    </div>
+    <div class="buttons">
+        <a id="accept_btn" class="btn" href="javascript:void(0)">Got it!</a>
+    </div>
+</section>
+<script>
+const storageType = localStorage;
+const consentPropertyName = 'cookie_consent';
+
+const showPopup = () => !storageType.getItem(consentPropertyName);
+const saveToStorage = () => storageType.setItem(consentPropertyName, 'accept');
+
+window.addEventListener("load", () => {
+    const cookiePopup = document.getElementById('cookie_consent');
+    const acceptBtn = document.getElementById('accept_btn');
+
+    const acceptFn = event => {
+        saveToStorage();
+        cookiePopup.classList.add('hidden');
+    };
+
+    acceptBtn.addEventListener('click', acceptFn);
+
+    if (showPopup()) {
+        setTimeout(() => {
+            cookiePopup.classList.remove('hidden');
+        }, 20);
+    }
+
+});
+</script>
+    <section class="banner">
+        <article class="text">
+			<h2>Mobile Data </h2>
+			<p>A quick, painless, scalable API for distributing virtual bundles across mobile service providers in Africa</p>
+			<a target="_blank" href="https://account.africastalking.com/auth/register/" class="green button">Start Building <object class="arrow" type="image/svg+xml" data="img/arrow.svg"></object></a>
+		</article>
+		<article class="image">
+			<img src="https://cms.africastalking.com/uploads/phone_1_236321cfc0.png" alt="phone (1).png">
+		</article>
+    </section>
+	<section class="products">
+		<article class="text">
+			<h3>Product Overview</h3>
+			<p><p>We offer mobile data distribution services instantly to mobile subscribers with instant notifications on delivery or failure. Using our Mobile Data API attracts discounts on every transaction saving money for you.</p></p>
+		</article>
+		<article class="product_grid">
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/delivery_notifications_749ba40abf.svg" alt="Delivery Notification">
+					<div class="content">
+						<h4>Delivery Notifications</h4>
+						<p>We receive and share success or failure notifications for all Mobile Data requests processed to your application</p>
+					</div>
+				</article>
+			</div>
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/high_capacity_40914fc252.svg" alt="High Capacity">
+					<div class="content">
+						<h4>High Capacity</h4>
+						<p>Our Mobile Data gateway is built to handle thousands of concurrent requests at any one time</p>
+					</div>
+				</article>
+			</div>
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/earn_discounts_490d50d6dd.svg" alt="earn_discounts.svg">
+					<div class="content">
+						<h4>Earn Discounts</h4>
+						<p>Every Mobile Data transaction attracts a discount that you can use to monetize your API calls</p>
+					</div>
+				</article>
+			</div>
+			
+		</article>
+	</section>
+	<section class="use_cases_2">
+		<h3>Use Cases</h3>
+		<div class="container">
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/micro_payments_solutions_8e60bdc2bd.svg" alt="Micro-payment Solutions">
+				<h4>Micro-payment Solutions</h4>
+				<p>Virtual Mobile Data is one of the most efficient channels for making micro payments to a large group of people in emerging markets. Our platform makes it easy to build a solution like this and earn discounts when doing it.</p>
+			</article>
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/incentivising_users_1ebb71b94b.svg" alt="Incentivising Users">
+				<h4>Incentivising Users</h4>
+				<p>Mobile Data rewards can be a great incentive for a mobile subscriber to take part in an activity. Use it to drive up survey response rates, run mass-market advertising campaigns or promote content.</p>
+			</article>
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/reselling_8e97dad3b4.svg" alt="reselling.svg">
+				<h4>Supporting App Usage</h4>
+				<p>Provide your users with a data package upon sign-up to your platform so as to facilitate initial app exploration and encourage engagement without the worry of personal data costs.</p>
+			</article>
+			
+		</div>
+	</section>
+	<section class="developers">
+		<object class="section_icon" type="image/svg+xml" data="img/section_icon.svg"></object>
+		<h3>Start sending mobile data</h3>
+		<article class="code">
+			<article class="editor">
+				<div class="container">
+					<div class="raw-html-embed"><div class="container">
+<span class="blue"># import package</span>
+<span><span class="brown">import</span> africastalking</span>
+<br>
+<span class="blue">#initialize SDK</span>
+<span>username = "YOUR_USERNAME"</span>
+<br>
+<span class="blue"># Initialize a service e.g. mobiledata</span>
+<span>mobiledata = africastalking.<span class="grey">MobileData</span></span>
+<br>
+<span class="blue"># Use the service synchronously</span>
+<span>response = mobiledata.send(
+<br>productName="Mobile Data",
+<br>recipients=[{
+<br><span class="indent"><span class="orange">phoneNumber</span>: "+2547XXXXXXXX",
+<br><span class="orange">quantity</span>: 1,
+<br><span class="orange">unit</span>: "50MB",
+<br><span class="orange">validity</span>: "Day"</span>
+</span>
+}])
+<br>
+<span><span class="orange">print</span>(response)</span>
+</div></div>
+				</div>
+			</article>
+			<article class="description">
+				<p class="yoda">AT Developers</p>
+				<h4>Start sending mobile data</h4>
+				<p class="content"><p>We have provided extensive resources to help you quickly build, integrate and test your applications.</p></p>
+				<a target="_blank" href="https://developers.africastalking.com/docs/data/sending" class="orange button">See sample code</a>
+			</article>
+		</article>
+	</section>
+	<section class="pricing">
+  <span id="pricing" class="pricing_target"></span>
+  <h3>Pricing</h3>
+  <span class="dropdown tabmenu button">
+	<a data-toggle="dropdown">Kenya</a>
+	<ul class="dropdown-menu toggle">
+    <a data-tab="kenya">Kenya</a>
+    <a data-tab="uganda">Uganda</a>
+    <a data-tab="nigeria">Nigeria</a>
+    <a data-tab="ghana">Ghana</a>
+    <a data-tab="south_africa">South Africa</a>
+	</ul>
+  </span>
+  <article class="table tabs">
+	<div class="kenya tab show">
+    <h3></h3>
+		<h4></h4>
+    <table>
+      <thead>
+        <th>Telco</th>
+        <th>Validity</th>
+        <th>Bundle Package</th>
+        <th>WhatsApp</th>
+        <th>Cost in KES</th>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <td>Safaricom</td>
+            <td>30 days</td>
+            <td>50MB</td>
+            <td>YES</td>
+            <td>10.00</td>
+          </tr>
+        
+          <tr>
+            <td>Safaricom</td>
+            <td>30 days</td>
+            <td>100MB</td>
+            <td>YES</td>
+            <td>20.00</td>
+          </tr>
+        
+          <tr>
+            <td>Safaricom</td>
+            <td>30 days</td>
+            <td>250MB</td>
+            <td>YES</td>
+            <td>50.00</td>
+          </tr>
+        
+          <tr>
+            <td>Safaricom</td>
+            <td>30 days</td>
+            <td>500MB</td>
+            <td>YES</td>
+            <td>100.00</td>
+          </tr>
+        
+          <tr>
+            <td>Safaricom</td>
+            <td>30 days</td>
+            <td>1GB</td>
+            <td>YES</td>
+            <td>205.00</td>
+          </tr>
+        
+          <tr>
+            <td>Safaricom</td>
+            <td>30 days</td>
+            <td>5GB</td>
+            <td>YES</td>
+            <td>1,025.00</td>
+          </tr>
+        
+          <tr>
+            <td>Safaricom</td>
+            <td>30 days</td>
+            <td>10GB</td>
+            <td>YES</td>
+            <td>2,050.00</td>
+          </tr>
+        
+      </tbody>
+    </table>
+	</div>
+	<div class="uganda tab">
+    <h3></h3>
+		<h4></h4>
+    <table>
+      <thead>
+        <th>Telco</th>
+        <th>Validity</th>
+        <th>Bundle Package</th>
+        <th>Cost in UGX</th>
+        <th>Discount</th>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Daily</td>
+            <td>50 MB</td>
+            <td>UGX 250</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Daily</td>
+            <td>100 MB + 50 Mins</td>
+            <td>UGX 500</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Daily</td>
+            <td>250 MB + 100 Mins</td>
+            <td>UGX 750</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Daily</td>
+            <td>400 MB + 300 Mins</td>
+            <td>UGX 1,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Daily</td>
+            <td>1 GB + 1,000 Mins</td>
+            <td>UGX 2,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Daily</td>
+            <td>5 GB + <b>Unlimited Mins</b></td>
+            <td>UGX 5,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Weekly</td>
+            <td>2 GB + 100 Mins</td>
+            <td>UGX 5,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Weekly</td>
+            <td>5 GB + 300 Mins</td>
+            <td>UGX 10,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Weekly</td>
+            <td>10 GB + 500 Mins</td>
+            <td>UGX 15,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Weekly</td>
+            <td>20 GB + 1,000 Mins</td>
+            <td>UGX 20,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Monthly</td>
+            <td>1.5 GB + 300 Mins</td>
+            <td>UGX 5,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Monthly</td>
+            <td>4 GB + 500 Mins</td>
+            <td>UGX 10,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Monthly</td>
+            <td>10 GB + <b>Unlimited Mins</b></td>
+            <td>UGX 15,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Monthly</td>
+            <td>20 GB + <b>Unlimited Mins</b></td>
+            <td>UGX 20,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Monthly</td>
+            <td>25 GB + <b>Unlimited Mins</b></td>
+            <td>UGX 30,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Monthly</td>
+            <td>50 GB + <b>Unlimited Mins</b></td>
+            <td>UGX 50,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>Lyca Mobile</td>
+            <td>Monthly</td>
+            <td>100 GB + <b>Unlimited Mins</b></td>
+            <td>UGX 100,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+      </tbody>
+    </table>
+    <br/>
+    <table>
+      <thead>
+        <th>Telco</th>
+        <th>Validity</th>
+        <th>Bundle Package</th>
+        <th>Cost in UGX</th>
+        <th>Discount</th>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Daily</td>
+            <td>70 MB</td>
+            <td>UGX 500</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Daily</td>
+            <td>165 MB</td>
+            <td>UGX 1,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Daily</td>
+            <td>500 MB</td>
+            <td>UGX 2,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Daily</td>
+            <td>1.5 GB</td>
+            <td>UGX 5,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Weekly</td>
+            <td>1.5 GB</td>
+            <td>UGX 10,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Weekly</td>
+            <td>5 GB</td>
+            <td>UGX 20,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Monthly</td>
+            <td>1.5 GB</td>
+            <td>UGX 5,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Monthly</td>
+            <td>3.2 GB</td>
+            <td>UGX 10,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Monthly</td>
+            <td>7.5 GB</td>
+            <td>UGX 20,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Monthly</td>
+            <td>22 GB</td>
+            <td>UGX 50,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Monthly</td>
+            <td>48 GB</td>
+            <td>UGX 100,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+          <tr>
+            <td>MTN Uganda</td>
+            <td>Monthly</td>
+            <td>170 GB</td>
+            <td>UGX 550,000</td>
+            <td>3%</td>
+
+          </tr>
+        
+      </tbody>
+    </table>
+	</div>
+  <div class="nigeria tab">
+    <table>
+      <thead>
+        <th>Telco</th>
+        <th>Validity</th>
+        <th>Bundle Package</th>
+        <th>Cost in NGN</th>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Bi-weekly</td>
+            <td>200 MB</td>
+            <td>50</td>
+          </tr>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Bi-weekly</td>
+            <td>500 MB</td>
+            <td>125</td>
+          </tr>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Monthly</td>
+            <td>500 MB</td>
+            <td>125</td>
+          </tr>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Monthly</td>
+            <td>1 GB</td>
+            <td>250</td>
+          </tr>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Monthly</td>
+            <td>2 GB</td>
+            <td>500</td>
+          </tr>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Monthly</td>
+            <td>3 GB</td>
+            <td>750</td>
+          </tr>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Monthly</td>
+            <td>5 GB</td>
+            <td>1250</td>
+          </tr>
+        
+          <tr>
+            <td>Glo Mobile</td>
+            <td>Monthly</td>
+            <td>10 GB</td>
+            <td>2500</td>
+          </tr>
+        
+      </tbody>
+    </table>
+	</div>
+  <div class="ghana tab">
+    <table>
+      <thead>
+        <th>Telco</th>
+        <th>Bundle Package</th>
+        <th>Cost in GHS</th>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <td>MTN (NonExpiry)</td>
+            <td>GHS 0.50</td>
+            <td>17.79 MB</td>
+          </tr>
+        
+          <tr>
+            <td>MTN (NonExpiry)</td>
+            <td>GHS 1.00</td>
+            <td>35.57 MB</td>
+          </tr>
+        
+          <tr>
+            <td>MTN (NonExpiry)</td>
+            <td>GHS 3.00</td>
+            <td>349.24 MB</td>
+          </tr>
+        
+          <tr>
+            <td>MTN (NonExpiry)</td>
+            <td>GHS 10.00</td>
+            <td>718.91 MB</td>
+          </tr>
+        
+          <tr>
+            <td>MTN (NonExpiry)</td>
+            <td>GHS 30.00</td>
+            <td>5.24 GB</td>
+          </tr>
+        
+          <tr>
+            <td>MTN (NonExpiry)</td>
+            <td>GHS 350.00</td>
+            <td>92.88 GB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 0.98</td>
+            <td>45 MB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 1.96</td>
+            <td>100 MB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 2.94</td>
+            <td>350 MB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 4.90</td>
+            <td>500 MB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 9.80</td>
+            <td>800 MB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 19.60</td>
+            <td>1.5 GB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 49.00</td>
+            <td>4 GB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 98.00</td>
+            <td>9 GB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 196.00</td>
+            <td>30 GB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 294.00</td>
+            <td>90 GB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 343.00</td>
+            <td>105 GB</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 1.96</td>
+            <td>40 MB + 25 min</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 4.90</td>
+            <td>120 MB + 65 min</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 9.80</td>
+            <td>260 MB + 135 min</td>
+          </tr>
+        
+          <tr>
+            <td>AirtelTigo (NonExpiry)</td>
+            <td>GHS 14.70</td>
+            <td>400 MB + 205 min</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 0.49</td>
+            <td>20 MB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 0.98</td>
+            <td>45 MB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 1.96</td>
+            <td>100 MB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 4.90</td>
+            <td>500 MB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 9.80</td>
+            <td>1 GB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 19.60</td>
+            <td>1.5 GB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 49.00</td>
+            <td>4 GB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 98.00</td>
+            <td>9 GB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 196.00</td>
+            <td>30 GB</td>
+          </tr>
+        
+          <tr>
+            <td>Telecel (NonExpiry)</td>
+            <td>GHS 294.00</td>
+            <td>90 GB</td>
+          </tr>
+        
+      </tbody>
+    </table>
+	</div>
+  <div class="south_africa tab">
+    <h3 class="h-voda">Vodacom</h3>
+    <h4>Vodacom - Voice Deals</h4>
+    <table>
+      <thead>
+        <th>Product Code</th>
+        <th>Cost in Rand</th>
+        <th>Description</th>
+        <th>Network ID</th>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <td>394</td>
+            <td>2</td>
+            <td>Power 10min Voice Bundle R2</td>
+            <td>Vodacom</td>
+          </tr>
+        
+          <tr>
+            <td>493</td>
+            <td>5</td>
+            <td>Power 60min Voice Bundle R5</td>
+            <td>Vodacom</td>
+          </tr>
+        
+          <tr>
+            <td>3246</td>
+            <td>29</td>
+            <td>DayByDay Three Day Voice 100min R29</td>
+            <td>Vodacom</td>
+          </tr>
+        
+          <tr>
+            <td>3247</td>
+            <td>50</td>
+            <td>DayByDay Seven Day Voice 60min R50</td>
+            <td>Vodacom</td>
+          </tr>
+        
+          <tr>
+            <td>3248</td>
+            <td>69</td>
+            <td>DayByDay Seven Day Voice 100min R69</td>
+            <td>Vodacom</td>
+          </tr>
+        
+          <tr>
+            <td>3249</td>
+            <td>299</td>
+            <td>DayByDay Thirty Day Voice 100min R299</td>
+            <td>Vodacom</td>
+          </tr>
+        
+      </tbody>
+    </table>
+    <button class="data-toggle-btn" data-target="priceId">Show More</button>
+    <div class="data-toggle hidden" id="priceId">
+      <h3></h3>
+      <h4>Vodacom - LTE Deals</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Product Code</th>
+            <th>Cost in Rand</th>
+            <th>Description</th>
+            <th>Network ID</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>3087</td>
+              <td>49</td>
+              <td>LTE 2GB Anytime + 2GB Night Owl R49</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3090</td>
+              <td>99</td>
+              <td>LTE 5GB Anytime + 5GB Night Owl R99</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3091</td>
+              <td>149</td>
+              <td>LTE 10GB Anytime + 10GB Night Owl R149</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3547</td>
+              <td>219</td>
+              <td>LTE 20GB Anytime + 20GB Night Owl R199</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3088</td>
+              <td>299</td>
+              <td>LTE 50GB + 50GB Night Owl R299</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3089</td>
+              <td>349</td>
+              <td>LTE 100GB + 100GB Night Owl R349</td>
+              <td>Vodacom</td>
+            </tr>
+          
+        </tbody>
+      </table>
+      <h3></h3>
+      <h4>Vodacom - Daily Deals</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Product Code</th>
+            <th>Cost in Rand</th>
+            <th>Description</th>
+            <th>Network ID</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>3573</td>
+              <td>32</td>
+              <td>Daily 1.5GB R32</td>
+              <td>Vodacom</td>
+            </tr>
+          
+        </tbody>
+      </table>
+      <h3></h3>
+      <h4>Vodacom - Weekly Deals</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Product Code</th>
+            <th>Cost in Rand</th>
+            <th>Description</th>
+            <th>Network ID</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>3565</td>
+              <td>18</td>
+              <td>Weekly 150MB R18</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3566</td>
+              <td>31</td>
+              <td>Weekly 300MB R31</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3567</td>
+              <td>52</td>
+              <td>Weekly 600MB R52</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3568</td>
+              <td>73</td>
+              <td>Weekly 1.2GB R73</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3569</td>
+              <td>105</td>
+              <td>Weekly 2.2GB R105</td>
+              <td>Vodacom</td>
+            </tr>
+          
+        </tbody>
+      </table>
+      <h3></h3>
+      <h4>Vodacom - Monthly Deals</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Product Code</th>
+            <th>Cost in Rand</th>
+            <th>Description</th>
+            <th>Network ID</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>3558</td>
+              <td>13</td>
+              <td>Monthly 75MB R13</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3553</td>
+              <td>32</td>
+              <td>Monthly 240MB R32</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3555</td>
+              <td>53</td>
+              <td>Monthly 400MB R53</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3557</td>
+              <td>74</td>
+              <td>Monthly 600MB R74</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3548</td>
+              <td>89</td>
+              <td>Monthly 1.2GB R89</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3552</td>
+              <td>155</td>
+              <td>Monthly 2.5GB R155</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3554</td>
+              <td>259</td>
+              <td>Monthly 4.5GB R259</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3559</td>
+              <td>365</td>
+              <td>Monthly 7GB R365</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3550</td>
+              <td>499</td>
+              <td>Monthly 12GB R499</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3551</td>
+              <td>549</td>
+              <td>Monthly 18GB R549</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3556</td>
+              <td>712</td>
+              <td>Monthly 40GB R712</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3260</td>
+              <td>799</td>
+              <td>Monthly 60GB R799</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3259</td>
+              <td>999</td>
+              <td>Monthly 120GB R999</td>
+              <td>Vodacom</td>
+            </tr>
+          
+        </tbody>
+      </table>
+      <h3></h3>
+      <h4>Vodacom - Social Media Deals</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Product Code</th>
+            <th>Cost in Rand</th>
+            <th>Description</th>
+            <th>Network ID</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>2949</td>
+              <td>3</td>
+              <td>Daily WhatsApp 50MB R3</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>2950</td>
+              <td>5</td>
+              <td>Daily WhatsApp 250MB R5</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3561</td>
+              <td>7</td>
+              <td>Three Day WhatsApp 150MB R7</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3621</td>
+              <td>12</td>
+              <td>Three Day TikTok 500MB R12</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3562</td>
+              <td>13</td>
+              <td>Weekly WhatsApp 300MB R13</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3622</td>
+              <td>20</td>
+              <td>Weekly TikTok 1GB R20</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3623</td>
+              <td>35</td>
+              <td>Monthly TikTok 1GB R35</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3560</td>
+              <td>37</td>
+              <td>Monthly WhatsApp 1.2GB R37</td>
+              <td>Vodacom</td>
+            </tr>
+          
+            <tr>
+              <td>3625</td>
+              <td>99</td>
+              <td>Monthly TikTok 5GB R99</td>
+              <td>Vodacom</td>
+            </tr>
+          
+        </tbody>
+      </table>
+    </div>
+      <br/><br/><br/>
+      <h3 class="h-mtn">MTN</h3>
+      <h4>MTN - Voice Deals</h4>
+      <table>
+        <thead>
+          <th>Product Code</th>
+          <th>Cost in Rand</th>
+          <th>Description</th>
+          <th>Network ID</th>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>2468</td>
+              <td>3</td>
+              <td>Daily All-Net Voice 5min R3</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>2469</td>
+              <td>5</td>
+              <td>Daily All-Net Voice 10min R5</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>3151</td>
+              <td>10</td>
+              <td>Daily All-Net Voice 30min R10</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>3152</td>
+              <td>12</td>
+              <td>Daily All-New Voice 60min R12</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>3153</td>
+              <td>20</td>
+              <td>Daily All-New Voice 120min R20</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>2485</td>
+              <td>5</td>
+              <td>Daily On-Net Voice 55min R5</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>2473</td>
+              <td>30</td>
+              <td>Weekly All-Net Voice 70min R30</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>2477</td>
+              <td>150</td>
+              <td>Weekly All-Net Voice 600min R150</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>3464</td>
+              <td>30</td>
+              <td>Weekly On-Net Voice 280min R30</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>2491</td>
+              <td>100</td>
+              <td>Weekly On-Net Voice 1050min R100</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>2490</td>
+              <td>50</td>
+              <td>Monthly On-Net Voice 350min R50</td>
+              <td>MTN</td>
+            </tr>
+          
+            <tr>
+              <td>3108</td>
+              <td>100</td>
+              <td>Monthly On-Net Voice 900Min R100</td>
+              <td>MTN</td>
+            </tr>
+          
+        </tbody>
+      </table>
+      <button class="data-toggle-btn" data-target="priceMtnId">Show More</button>
+      <div class="data-toggle hidden" id="priceMtnId">
+        <h3></h3>
+        <h4>MTN - Hourly Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3581</td>
+                <td>7</td>
+                <td>Hourly Data 150MB R7</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3582</td>
+                <td>9</td>
+                <td>Hourly Data 500MB R9</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2498</td>
+                <td>12</td>
+                <td>Hourly Rush Hour 1GB R12</td>
+                <td>MTN</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>MTN - Daily Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>2391</td>
+                <td>29</td>
+                <td>1GB Daily x1 Day EveryDayGigs R29</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2392</td>
+                <td>49</td>
+                <td>2GB Daily x1 Day EveryDayGigs R49</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3584</td>
+                <td>11</td>
+                <td>Daily Data 100MB R11</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3585</td>
+                <td>17</td>
+                <td>Daily Data 250MB R17</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3586</td>
+                <td>32</td>
+                <td>Daily Data 1.5GB R32</td>
+                <td>MTN</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>MTN - Weekly Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>873</td>
+                <td>55</td>
+                <td>Data Bundle R55 500MB Weekly</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2960</td>
+                <td>55</td>
+                <td>Seven Day EveryDayGigs 3.5GB R55</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2563</td>
+                <td>99</td>
+                <td>Seven Day EveryDayGigs 7GB R99</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3588</td>
+                <td>15</td>
+                <td>Weekly Data 80MB R15</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3589</td>
+                <td>18</td>
+                <td>Weekly Data 150MB R18</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3590</td>
+                <td>29</td>
+                <td>Weekly Data 250MB R29</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3591</td>
+                <td>69</td>
+                <td>Weekly Data 1.2GB R69</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3592</td>
+                <td>105</td>
+                <td>Weekly Data 2.5GB R105</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3593</td>
+                <td>210</td>
+                <td>Weekly Data 6GB R210</td>
+                <td>MTN</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>MTN - Monthly Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3444</td>
+                <td>20</td>
+                <td>Monthly Data 120MB R20</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3594</td>
+                <td>30</td>
+                <td>Monthly Data 220MB R30</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3446</td>
+                <td>79</td>
+                <td>Monthly Data 1GB R79</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3595</td>
+                <td>89</td>
+                <td>Monthly Data 1.2GB R89</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3596</td>
+                <td>155</td>
+                <td> Monthly Data 2.5GB + 2.5GB R155</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3597</td>
+                <td>215</td>
+                <td> Monthly Data 3.5GB + 3.5GB R215</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3598</td>
+                <td>299</td>
+                <td>Monthly Data 5.5GB + 5.5GB R299</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3599</td>
+                <td>499</td>
+                <td>Monthly Data 12GB + 12GB R499</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3575</td>
+                <td>269</td>
+                <td>Monthly Super Data 30GB R269</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3576</td>
+                <td>389</td>
+                <td>Monthly Super Data 70GB R389</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3577</td>
+                <td>499</td>
+                <td>Monthly Super Data 200GB R499</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2735</td>
+                <td>99</td>
+                <td>Data Bundle R99 1.5GB Monthly</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2740</td>
+                <td>599</td>
+                <td>Data Bundle R599 20GB+20GB Monthly</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3461</td>
+                <td>169</td>
+                <td>Thirty Day EveryDayGigs 15GB R169</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2964</td>
+                <td>299</td>
+                <td>Thirty Day EveryDayGigs 30GB R299</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2965</td>
+                <td>399</td>
+                <td>Thirty Day EveryDayGigs 60GB R399</td>
+                <td>MTN</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>MTN - Social Media Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3602</td>
+                <td>7</td>
+                <td>3 Day Whatsapp 150MB R7</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2942</td>
+                <td>12</td>
+                <td>3 Day Whatsapp 1GB R12</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3605</td>
+                <td>33</td>
+                <td>20 Day Whatsapp 1GB R33</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3600</td>
+                <td>3</td>
+                <td>Daily Whatsapp 50MB R3</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3601</td>
+                <td>7</td>
+                <td>Daily Whatsapp 250MB R7</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2318</td>
+                <td>5</td>
+                <td>Daily Facebook 200MB R5</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3603</td>
+                <td>12</td>
+                <td>Weekly Whatsapp 300MB R12</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3604</td>
+                <td>22</td>
+                <td>Weekly Whatsapp 1GB R22</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>2946</td>
+                <td>10</td>
+                <td>Weekly Facebook 300MB R10</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3608</td>
+                <td>25</td>
+                <td>Weekly Facebook 1GB R25</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3606</td>
+                <td>37</td>
+                <td>Monthly Whatsapp 1.2GB R37</td>
+                <td>MTN</td>
+              </tr>
+            
+              <tr>
+                <td>3607</td>
+                <td>55</td>
+                <td>Monthly Whatsapp 2GB R55</td>
+                <td>MTN</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      <br/><br/><br/>
+      <h3 class="h-cell">Cell C</h3>
+      <h4>Cell C - Voice Deals</h4>
+      <table>
+        <thead>
+          <th>Product Code</th>
+          <th>Cost in Rand</th>
+          <th>Description</th>
+          <th>Network ID</th>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>3028</td>
+              <td>5</td>
+              <td>Daily Call 10min R5</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3029</td>
+              <td>9</td>
+              <td>Daily Call 20min R9</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3030</td>
+              <td>19</td>
+              <td>Daily Call 60min R19</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3027</td>
+              <td>29</td>
+              <td>Daily Call 100min R29</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3049</td>
+              <td>10</td>
+              <td>Weekly Call 15min R10</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3051</td>
+              <td>19</td>
+              <td>Weekly Call 35min R19</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3052</td>
+              <td>25</td>
+              <td>Weekly Call 50min R25</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3048</td>
+              <td>39</td>
+              <td>Weekly Call 100min R39</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3050</td>
+              <td>69</td>
+              <td>Weekly Call 200min R69</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3040</td>
+              <td>25</td>
+              <td>Monthly Call Any-Net 30min R25</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3041</td>
+              <td>50</td>
+              <td>Monthly Call Any-Net 90min R50</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3039</td>
+              <td>99</td>
+              <td>Monthly Call Any-Net 240min R99</td>
+              <td>Cell C</td>
+            </tr>
+          
+            <tr>
+              <td>3038</td>
+              <td>229</td>
+              <td>Monthly Call Any-Net 1000min R229</td>
+              <td>Cell C</td>
+            </tr>
+          
+        </tbody>
+      </table>
+      <button class="data-toggle-btn" data-target="priceCellId">Show More</button>
+      <div class="data-toggle hidden" id="priceCellId">
+        <h3></h3>
+        <h4>Cell C - LTE Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3626</td>
+                <td>99</td>
+                <td>Monthly Home Connecta Flexi 6GB+6GB R99</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3627</td>
+                <td>149</td>
+                <td>Monthly Home Connecta Flexi 10GB+10GB R149</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3628</td>
+                <td>219</td>
+                <td>Monthly Home Connecta Flexi 25GB+25GB R219</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3629</td>
+                <td>259</td>
+                <td>Monthly Home Connecta Flexi 40GB+40GB R259</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3630</td>
+                <td>279</td>
+                <td>Monthly Home Connecta Flexi 50GB+50GB R279</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2953</td>
+                <td>99</td>
+                <td>Two Month HCF Data & Voice 10GB+60min R99</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2954</td>
+                <td>199</td>
+                <td>Two Month HCF Data & Voice 20GB+90min R199</td>
+                <td>Cell C</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Cell C - Daily Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3094</td>
+                <td>5</td>
+                <td>All-In-One+ Daily 90MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3095</td>
+                <td>10</td>
+                <td>All-In-One+ Daily 150MB R10</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3096</td>
+                <td>20</td>
+                <td>All-In-One+ Daily 450MB R20</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3024</td>
+                <td>5</td>
+                <td>Daily 30MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3026</td>
+                <td>10</td>
+                <td>Daily 80MB R10</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3020</td>
+                <td>15</td>
+                <td>Daily 150MB R15</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3023</td>
+                <td>17</td>
+                <td>Daily 300MB R17</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3025</td>
+                <td>19</td>
+                <td>Daily 600MB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3021</td>
+                <td>25</td>
+                <td>Daily 1GB R25</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3022</td>
+                <td>35</td>
+                <td>Daily 2GB R35</td>
+                <td>Cell C</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Cell C - Weekly Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3097</td>
+                <td>20</td>
+                <td>All-In-One + Weekly 300MB R20</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3098</td>
+                <td>49</td>
+                <td>All-In-One + Weekly 1GB R49</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3099</td>
+                <td>79</td>
+                <td>All-In-One + Weekly 3GB R79</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3100</td>
+                <td>129</td>
+                <td>All-In-One + Weekly 6GB R129</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2995</td>
+                <td>89</td>
+                <td>Seven Day DayByDay 1GB R89</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3043</td>
+                <td>19</td>
+                <td>Weekly 150MB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3045</td>
+                <td>29</td>
+                <td>Weekly 250MB R29</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3047</td>
+                <td>49</td>
+                <td>Weekly 500MB R49</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3044</td>
+                <td>69</td>
+                <td>Weekly 1GB R69</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3046</td>
+                <td>99</td>
+                <td>Weekly 2GB R99</td>
+                <td>Cell C</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Cell C - Monthly Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3102</td>
+                <td>99</td>
+                <td>All-In-One + Monthly 2GB R99</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3103</td>
+                <td>149</td>
+                <td>All-In-One + Monthly 3GB R149</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2400</td>
+                <td>35</td>
+                <td>Cell C R35 250 MB Data</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3033</td>
+                <td>19</td>
+                <td>Monthly 100MB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3034</td>
+                <td>29</td>
+                <td>Monthly 150MB R29</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3035</td>
+                <td>49</td>
+                <td>Monthly 350MB R49</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3037</td>
+                <td>69</td>
+                <td>Monthly 600MB R69</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2894</td>
+                <td>85</td>
+                <td>Monthly 1GB+1GB R85</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2895</td>
+                <td>99</td>
+                <td>Monthly 1.5GB+1.5GB R99</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2896</td>
+                <td>149</td>
+                <td>Monthly 2GB+2GB R149</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2897</td>
+                <td>199</td>
+                <td>Monthly 3GB+3GB R199</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2898</td>
+                <td>249</td>
+                <td>Monthly 4GB+4GB R249</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>1202</td>
+                <td>299</td>
+                <td>Monthly 6GB+6GB R299</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2899</td>
+                <td>469</td>
+                <td>Monthly 10GB+10GB R469</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3036</td>
+                <td>489</td>
+                <td>Monthly 40GB R489</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2903</td>
+                <td>50</td>
+                <td>Monthly All-in-One 450MB R50</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2631</td>
+                <td>359</td>
+                <td>Monthly All-in-One 5GB R359</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2632</td>
+                <td>669</td>
+                <td>Monthly All-in-One 10GB R669</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2633</td>
+                <td>1,249</td>
+                <td>Monthly All-in-One 20GB R1249</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2353</td>
+                <td>5</td>
+                <td>R5 All in One 30</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2354</td>
+                <td>15</td>
+                <td>R15 All in One 120</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2355</td>
+                <td>35</td>
+                <td>R35 All in One 300</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2356</td>
+                <td>95</td>
+                <td>R95 All in One 1GB</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2357</td>
+                <td>195</td>
+                <td>R195 All in One 2.5GB</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2996</td>
+                <td>99</td>
+                <td>Thirty Day DayByDay 250MB R99</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3013</td>
+                <td>169</td>
+                <td>Thirty Day DayByDay 500MB R169</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2997</td>
+                <td>299</td>
+                <td>Thirty Day DayByDay 1GB R299</td>
+                <td>Cell C</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Cell C - Social Media Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3119</td>
+                <td>5</td>
+                <td>Daily Facebook 250MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3120</td>
+                <td>5</td>
+                <td>Daily Instagram 250MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3121</td>
+                <td>5</td>
+                <td>Daily TikTok 250MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3031</td>
+                <td>5</td>
+                <td>Daily Whatsapp 250MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3122</td>
+                <td>5</td>
+                <td>Daily YouTube 250MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3123</td>
+                <td>9</td>
+                <td>Daily Facebook 500MB R9</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3124</td>
+                <td>9</td>
+                <td>Daily Instagram 500MB R9</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3125</td>
+                <td>9</td>
+                <td>Daily TikTok 500MB R9</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3126</td>
+                <td>9</td>
+                <td>Daily YouTube 500MB R9</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3011</td>
+                <td>10</td>
+                <td>Three Day Whatsapp 300MB R10</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3012</td>
+                <td>15</td>
+                <td>Seven Day Whatsapp 500MB R15</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3135</td>
+                <td>5</td>
+                <td>Weekly Facebook 100MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3136</td>
+                <td>5</td>
+                <td>Weekly Instagram 100MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3137</td>
+                <td>5</td>
+                <td>Weekly TikTok 100MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3138</td>
+                <td>5</td>
+                <td>Weekly YouTube 100MB R5</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3130</td>
+                <td>10</td>
+                <td>Weekly Facebook 350MB R10</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3131</td>
+                <td>10</td>
+                <td>Weekly Instagram 350MB R10</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3132</td>
+                <td>10</td>
+                <td>Weekly TikTok 350MB R10</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3133</td>
+                <td>10</td>
+                <td>Weekly YouTube 350MB R10</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3134</td>
+                <td>19</td>
+                <td>Weekly Facebook 1GB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3128</td>
+                <td>19</td>
+                <td>Weekly Instagram 1GB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3129</td>
+                <td>19</td>
+                <td>Weekly TikTok 1GB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3127</td>
+                <td>19</td>
+                <td>Weekly YouTube 1GB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3139</td>
+                <td>19</td>
+                <td>Monthly Facebook 500MB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3140</td>
+                <td>19</td>
+                <td>Monthly Instagram 500MB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3141</td>
+                <td>19</td>
+                <td>Monthly TikTok 500MB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3142</td>
+                <td>19</td>
+                <td>Monthly YouTube 500MB R19</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3143</td>
+                <td>29</td>
+                <td>Monthly Facebook 1GB R29</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3144</td>
+                <td>29</td>
+                <td>Monthly Instagram 1GB R29</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3145</td>
+                <td>29</td>
+                <td>Monthly TikTok 1GB R29</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3146</td>
+                <td>29</td>
+                <td>Monthly YouTube 1GB R29</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3147</td>
+                <td>49</td>
+                <td>Monthly Facebook 2.5GB R49</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3148</td>
+                <td>49</td>
+                <td>Monthly Instagram 2.5GB R49</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3149</td>
+                <td>49</td>
+                <td>Monthly TikTok 2.5GB R49</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3150</td>
+                <td>49</td>
+                <td>Monthly YouTube 2.5GB R49</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>1183</td>
+                <td>29</td>
+                <td>Monthly WhatsApp 1GB R29</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2389</td>
+                <td>20</td>
+                <td>WhatsApp R20 (600MB)</td>
+                <td>Cell C</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Cell C - 60days+ Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>914</td>
+                <td>599</td>
+                <td>Cell C Giga 10 R599</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>915</td>
+                <td>799</td>
+                <td>Cell C Giga 20 R799</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>916</td>
+                <td>899</td>
+                <td>Cell C Giga 30 R899</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>917</td>
+                <td>1099</td>
+                <td>Cell C Giga 50 R1099</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>918</td>
+                <td>1599</td>
+                <td>Cell C Giga 100 R1599</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>700</td>
+                <td>1999</td>
+                <td>Giga 200 R1999</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>369</td>
+                <td>999</td>
+                <td>Prepaid Unlimited R999</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3032</td>
+                <td>549</td>
+                <td>Six Month 50GB+50GB R549</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2635</td>
+                <td>899</td>
+                <td>Six Month 100GB+100GB R899</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>2636</td>
+                <td>1699</td>
+                <td>Six Month 200GB+200GB R1699</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3005</td>
+                <td>45</td>
+                <td>Two Month Home Connecta Flexi 2GB+2GB R45</td>
+                <td>Cell C</td>
+              </tr>
+            
+              <tr>
+                <td>3004</td>
+                <td>59</td>
+                <td>Two Month HCF Data & Voice 4GB+40min R59</td>
+                <td>Cell C</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      <br/><br/><br/>
+      <h3 class="h-telkom">Telkom</h3>
+      <h4>Telkom - Voice Deals</h4>
+      <table>
+        <thead>
+          <th>Product Code</th>
+          <th>Cost in Rand</th>
+          <th>Description</th>
+          <th>Network ID</th>
+        </thead>
+        <tbody>
+          
+            <tr>
+              <td>3110</td>
+              <td>5</td>
+              <td>All- Net Voice Minutes 10min R5</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3111</td>
+              <td>9</td>
+              <td>All- Net Voice Minutes 20min R9</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3112</td>
+              <td>15</td>
+              <td>All- Net Voice Minutes 25min R15</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3113</td>
+              <td>30</td>
+              <td>All- Net Voice Minutes 50min R30</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3114</td>
+              <td>60</td>
+              <td>All- Net Voice Minutes 100min R60</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3115</td>
+              <td>100</td>
+              <td>All- Net Voice Minutes 200min R100</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3116</td>
+              <td>150</td>
+              <td>All- Net Voice Minutes 300min R150</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3117</td>
+              <td>250</td>
+              <td>All- Net Voice Minutes 500min R250</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>3227</td>
+              <td>531</td>
+              <td>All-net Minutes 1000 Min R531</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>2870</td>
+              <td>5</td>
+              <td>Seven Day All Network Voice 10min R5</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+            <tr>
+              <td>2871</td>
+              <td>9</td>
+              <td>Seven Day All Network Voice 20min R9</td>
+              <td>Telkom Mobile</td>
+            </tr>
+          
+        </tbody>
+      </table>
+      <button class="data-toggle-btn" data-target="priceTelkomId">Show More</button>
+      <div class="data-toggle hidden" id="priceTelkomId">
+        <h3></h3>
+        <h4>Telkom - Time-based Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3157</td>
+                <td>5</td>
+                <td>Data 150MB 1 Hour  R5.00</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3158</td>
+                <td>8</td>
+                <td>Data 300MB 1 Hour  R8.00</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3159</td>
+                <td>10</td>
+                <td>Data 250MB 3 Hours  R10.00</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3160</td>
+                <td>12</td>
+                <td>Data 400MB 3 Hours  R12.00</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3161</td>
+                <td>15</td>
+                <td>Data 500MB 12 Hours  R15.00</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - Daily Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>2253</td>
+                <td>5</td>
+                <td>Daily Data Bundle 30MB R5</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3083</td>
+                <td>10</td>
+                <td>Daily Data Bundle 150MB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2255</td>
+                <td>20</td>
+                <td>Daily Data Bundle 300MB R20</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - FreeMe Boost Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>2304</td>
+                <td>29</td>
+                <td>FreeMe Boost  300MB R29</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2305</td>
+                <td>39</td>
+                <td>FreeMe Boost  600MB R39</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2306</td>
+                <td>99</td>
+                <td>FreeMe Boost  1.2GB R99</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2307</td>
+                <td>139</td>
+                <td>FreeMe Boost  1.8GB R139</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2308</td>
+                <td>189</td>
+                <td>FreeMe Boost  3.5GB R189</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2309</td>
+                <td>289</td>
+                <td>FreeMe Boost  6.5GB R289</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2310</td>
+                <td>389</td>
+                <td>FreeMe Boost  11.5GB R389</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2311</td>
+                <td>589</td>
+                <td>FreeMe Boost  18GB R589</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2312</td>
+                <td>689</td>
+                <td>FreeMe Boost  28GB R689</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - LTE Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>2552</td>
+                <td>49</td>
+                <td>Fourteen Day LTE On-net 3GB+3GB R49</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>1245</td>
+                <td>99</td>
+                <td>Two Month LTE On-net 7,5GB+7,5GB R99</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3609</td>
+                <td>199</td>
+                <td>LTE On-net 15GB+15GB R199</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3610</td>
+                <td>249</td>
+                <td>LTE On-net 25GB+25GB R249</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3611</td>
+                <td>299</td>
+                <td>LTE On-net 30GB+30GB R299</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3613</td>
+                <td>349</td>
+                <td>LTE On-net 40GB+40GB R349</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3614</td>
+                <td>429</td>
+                <td>LTE On-net 60GB+60GB R429</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3615</td>
+                <td>499</td>
+                <td>LTE On-net 80GB+80GB R499</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3616</td>
+                <td>549</td>
+                <td>LTE On-net 120GB+120GB R549</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3612</td>
+                <td>899</td>
+                <td>LTE On-net 1TB R899</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>1246</td>
+                <td>149</td>
+                <td>Monthly LTE On-net 10GB+10GB R149</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3617</td>
+                <td>599</td>
+                <td>Monthly LTE Unlimited All Hours 10Mbps R599</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3618</td>
+                <td>699</td>
+                <td>Monthly LTE Unlimited All Hours 20Mbps R699</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - Monthly Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3220</td>
+                <td>146</td>
+                <td>Data Bundle 2GB+2GB R146</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3221</td>
+                <td>209</td>
+                <td>Data Bundle 3GB+3GB R209</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3223</td>
+                <td>314</td>
+                <td>Data Bundle 5GB+5GB R314</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3226</td>
+                <td>493</td>
+                <td>Data Bundle 10GB+10GB R493</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3229</td>
+                <td>734</td>
+                <td>Data Bundle 20GB R734</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3232</td>
+                <td>1,574</td>
+                <td>Data Bundle 50GB R1574</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3233</td>
+                <td>2,624</td>
+                <td>Data Bundle 100GB R2624</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2422</td>
+                <td>7</td>
+                <td>All Network 35MB+35MB R7</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2423</td>
+                <td>14</td>
+                <td>All Network 75MB+75MB R14</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2424</td>
+                <td>29</td>
+                <td>All Network 150MB+150MB R29</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2425</td>
+                <td>49</td>
+                <td>All Network 300MB+300MB R49</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2426</td>
+                <td>69</td>
+                <td>All Network 500MB+500MB R69</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2868</td>
+                <td>79</td>
+                <td>All Network 1GB+1GB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2869</td>
+                <td>89</td>
+                <td>All Network 1,5GB+1,5GB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3238</td>
+                <td>99</td>
+                <td>Monthly Night Surfer 100GB R99</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3546</td>
+                <td>129</td>
+                <td>Monthly Night Surfer 100GB R129</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3009</td>
+                <td>229</td>
+                <td>Monthly SmartBroadband Unlimited Off-Peak Hours R229</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - 60days+ Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>2872</td>
+                <td>15</td>
+                <td>Two Month All Network Voice 25min R15</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2873</td>
+                <td>30</td>
+                <td>Two Month All Network Voice 50min R30</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2874</td>
+                <td>60</td>
+                <td>Two Month All Network Voice 100min R60</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2875</td>
+                <td>100</td>
+                <td>Two Month All Network Voice 200min R100</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2876</td>
+                <td>150</td>
+                <td>Two Month All Network Voice 300min R150</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2877</td>
+                <td>250</td>
+                <td>Two Month All Network Voice 500min R250</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2878</td>
+                <td>400</td>
+                <td>Two Month All Network Voice 1000min R400</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - Weekend Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>1096</td>
+                <td>10</td>
+                <td>100MB Weekend Data Bundle</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3241</td>
+                <td>10</td>
+                <td>Weekend TikTok Data Bundle 250MB R10</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3242</td>
+                <td>15</td>
+                <td>Weekend Tiktok Data Bundle 500MB R15</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>1097</td>
+                <td>19</td>
+                <td>200MB Weekend Data Bundle</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>1067</td>
+                <td>29</td>
+                <td>Weekend Data Bundle 500MB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>1068</td>
+                <td>49</td>
+                <td>Weekend Data Bundle 1GB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - Weekly Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>2262</td>
+                <td>5</td>
+                <td>Weekly Data Bundle 50MB R5</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3205</td>
+                <td>9</td>
+                <td>Weekly Chat Bundle 100MB R9</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3085</td>
+                <td>10</td>
+                <td>Weekly Chat Bundle 250MB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2263</td>
+                <td>15</td>
+                <td>Weekly Data Bundle 100MB R15</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2264</td>
+                <td>30</td>
+                <td>Weekly Data Bundle 250MB R30</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3216</td>
+                <td>36</td>
+                <td>Weekly Chat Bundle 1GB R36</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2265</td>
+                <td>50</td>
+                <td>Weekly Data Bundle 500MB R50</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2266</td>
+                <td>75</td>
+                <td>Weekly Data Bundle 1GB R75</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2267</td>
+                <td>100</td>
+                <td>Weekly Data Bundle 2GB R100</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <h3></h3>
+        <h4>Telkom - Social Media Deals</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Product Code</th>
+              <th>Cost in Rand</th>
+              <th>Description</th>
+              <th>Network ID</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>3209</td>
+                <td>16</td>
+                <td>Daily Chat Bundle 500MB R16</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2260</td>
+                <td>10</td>
+                <td>Daily Social Bundle 250MB R10</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3210</td>
+                <td>16</td>
+                <td>Daily Social Bundle 500MB R16</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3239</td>
+                <td>5</td>
+                <td>Daily Tiktok Data Bundle 150MB R5</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3240</td>
+                <td>10</td>
+                <td>Daily Tiktok Data Bundle 300MB R10</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3053</td>
+                <td>5</td>
+                <td>Daily WhatsApp 150MB R5</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3054</td>
+                <td>10</td>
+                <td>Daily WhatsApp 300MB R10</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3055</td>
+                <td>15</td>
+                <td>Daily WhatsApp Unlimited R15</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3205</td>
+                <td>9</td>
+                <td>Weekly Chat Bundle 100MB R9</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3216</td>
+                <td>36</td>
+                <td>Weekly Chat Bundle 1GB R36</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3085</td>
+                <td>10</td>
+                <td>Weekly Chat Bundle 250MB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3206</td>
+                <td>9</td>
+                <td>Weekly Social Bundle 100MB R9</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3084</td>
+                <td>10</td>
+                <td>Weekly Social Bundle 250MB</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3213</td>
+                <td>19</td>
+                <td>Weekly Social Bundle 500MB R19</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3217</td>
+                <td>36</td>
+                <td>Weekly Social Bundle 1GB R36</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2273</td>
+                <td>60</td>
+                <td>Weekly Social Bundle 2GB R60</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3243</td>
+                <td>14</td>
+                <td>Weekly TikTok Data Bundle 300MB R14</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3244</td>
+                <td>20</td>
+                <td>Weekly TikTok Data Bundle 600MB R20</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3056</td>
+                <td>10</td>
+                <td>Weekly WhatsApp 300MB R10</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3057</td>
+                <td>20</td>
+                <td>Weekly WhatsApp 750MB R20</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3058</td>
+                <td>35</td>
+                <td>Weekly WhatsApp Unlimited R35</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3212</td>
+                <td>16</td>
+                <td>Monthly Social Bundle 250MB R16</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3215</td>
+                <td>28</td>
+                <td>Monthly Social Bundle 500MB R28</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2278</td>
+                <td>40</td>
+                <td>Monthly Social Bundle 1GB R40</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2279</td>
+                <td>70</td>
+                <td>Monthly Social Bundle 2GB R70</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>2280</td>
+                <td>100</td>
+                <td>Monthly Social Bundle 3GB R100</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3245</td>
+                <td>35</td>
+                <td>Monthly Tiktok Data Bundle 1GB R35</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3059</td>
+                <td>30</td>
+                <td>Monthly WhatsApp 750MB R30</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3060</td>
+                <td>40</td>
+                <td>Monthly WhatsApp 1.5GB R40</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3061</td>
+                <td>100</td>
+                <td>Monthly WhatsApp Unlimited R100</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3211</td>
+                <td>16</td>
+                <td>Monthly Chat Bundle 250MB R16</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3214</td>
+                <td>28</td>
+                <td>Monthly Chat Bundle 500MB R28</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3218</td>
+                <td>45</td>
+                <td>Monthly Chat Bundle 1GB R45</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+              <tr>
+                <td>3219</td>
+                <td>75</td>
+                <td>Monthly Chat Bundle2GB R75</td>
+                <td>Telkom Mobile</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </div>
+	</div>
+  </article>
+</section>
+
+	<section class="sign_up">
+    <object class="section_pattern" type="image/svg+xml" data="img/section_pattern.svg"></object>
+    <article>
+        <h3>Ready to get started?</h3>
+        
+            <a class="orange button" target="_blank" href="https://account.africastalking.com/auth/register/">Yes, Sign me up!</a>
+        
+    </article>
+</section>
+	<footer>
+    
+        <nav class="">
+            <h4>PRODUCTS</h4>
+            
+                <a href="sms.html" target="_self">SMS</a>
+            
+                <a href="ussd.html" target="_self">USSD</a>
+            
+                <a href="voice.html" target="_self">Voice</a>
+            
+                <a href="airtime.html" target="_self">Airtime</a>
+            
+                <a href="mobiledata.html" target="_self">Mobile Data</a>
+            
+                <a href="chat.html" target="_self">Chat</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>RESOURCES</h4>
+            
+                <a href="http://help.africastalking.com/" target="_blank">Support</a>
+            
+                <a href="https://developers.africastalking.com/" target="_blank">Developers</a>
+            
+                <a href="https://github.com/AfricasTalkingLtd" target="_blank">Github</a>
+            
+                <a href="https://status.africastalking.com/" target="_blank">Status</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>COMPANY</h4>
+            
+                <a href="about.html" target="_self">Our Story</a>
+            
+                <a href="about/index.html#contactus" target="_self">Contact Us</a>
+            
+                <a href="careers.html" target="_self">Careers</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>LEGAL</h4>
+            
+                <a href="terms_of_service.html" target="_self">Terms of Service</a>
+            
+                <a href="privacy_policy.html" target="_self">Privacy Policy</a>
+            
+                <a href="service_level_agreement.html" target="_self">Service Level Agreement</a>
+            
+                <a href="code_of_conduct.html" target="_self">Code of Conduct</a>
+            
+                <a href="marketplace/terms_of_service.html" target="_self">Marketplace Terms of Service</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>FIND US</h4>
+            
+                <a href="https://www.facebook.com/africastalking/" target="_blank">Facebook</a>
+            
+                <a href="https://twitter.com/Africastalking/" target="_blank">Twitter</a>
+            
+                <a href="https://www.instagram.com/africastalking" target="_blank">Instagram</a>
+            
+                <a href="https://www.linkedin.com/company/africa&#39;s-talking-ltd" target="_blank">LinkedIn</a>
+            
+                <a href="https://www.youtube.com/channel/UCqzHjklPY_mis5xhp9YtAeg/" target="_blank">YouTube</a>
+            
+                <a href="https://www.tiktok.com/@africas_talking" target="_blank">TikTok</a>
+            
+                <a href="https://join.slack.com/t/africastalking/shared_invite/zt-38sb51cab-QdjmqAkVrUjuDwnEeuUFrg" target="_blank">Slack</a>
+            
+        </nav>
+   
+  
+    
+<!-- LinkedIn Code -->
+<script type="text/javascript">
+    _linkedin_partner_id = "4142660";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    </script><script type="text/javascript">
+    (function(l) {
+    if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+    window.lintrk.q=[]}
+    var s = document.getElementsByTagName("script")[0];
+    var b = document.createElement("script");
+    b.type = "text/javascript";b.async = true;
+    b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+    s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=4142660&fmt=gif" />
+</noscript>
+<!-- End LinkedIn Code -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4L29FT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Meta Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '289767037505403');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=289767037505403&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+<!-- Twitter conversion tracking base code and event code -->
+<script>
+    !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+    
+    },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+    
+    a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+    
+    twq('config','o516o');
+    
+    twq('event', 'tw-o516o-obux5');
+    
+</script>
+<!-- End Twitter conversion tracking base code and event code -->
+    
+
+                                                            
+<script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};var o=document.createElement("script");o.type="text/javascript",o.async=!0,o.src=i+"?sdkid="+e+"&lib="+t;var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+    
+      ttq.load('CPEO71BC77UCF4LD92T0');
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+                                                              
+<script>
+    window.onTurnstileLoad = function () {};
+    turnstile.ready(function () {
+        turnstile.render('#turnstile-container', {
+            sitekey: '0x4AAAAAAABVXqfHB2J3qqKD',
+            callback: function (token) {
+                document.getElementById('cf-turnstile-response').value = token;
+            },
+            'error-callback': function () {
+                console.error('Turnstile failed to load or validate.');
+            }
+        });
+    });
+</script>
+    <style>
+        footer:after{
+            content:"Africa's Talking. All rights reserved. © 2025";
+            height: 1px;
+            display: block;
+            position: absolute;
+            bottom: 100px;
+            background-color: #ffffff2b;
+            text-align: center;
+            line-height: 45px;
+            color: #ffffff80;
+            font-size: 10px;
+            font-family: "Montserrat", sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</footer>
+</body>
+</html>

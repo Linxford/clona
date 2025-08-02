@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Airtime API – Disburse airtime in bulk to your users | Africa’s Talking</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Distribute airtime dynamically and securely to your users across mobile service providers across Africa, earning discounts in the process.">
+    <link rel="icon" href="img/favicons/favicon-16x16.png" type="image/png" size="16x16">
+    <link rel="icon" href="img/favicons/favicon-32x32.png" type="image/png" size="32x32">
+    <link rel="icon" href="img/favicons/favicon-96x96.png" type="image/png" size="96x96">
+    
+		<meta name="theme-color" content="#40A161">
+	
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/3.0.1/js.cookie.min.js" 
+        integrity="sha512-wT7uPE7tOP6w4o28u1DN775jYjHQApdBnib5Pho4RB0Pgd9y7eSkAV1BTqQydupYDB9GBhTcQQzyNMPMV3cAew==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    </script>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onTurnstileLoad"></script>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,500,600" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheets/airtime.min.css">
+    
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+        
+            <script>
+    (function (i, s, o, g, r, a, m) {
+    i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+        (i[r].q = i[r].q || []).push(arguments)
+    }, i[r].l = 1 * new Date(); a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-76351642-1', 'auto');
+    ga('create', 'UA-173274110-1', 'auto', 'webDash');
+    ga('send', 'pageview');
+    ga('webDash.send', 'pageview');
+</script>
+
+<script type="text/javascript">
+    (function (e, t) {
+        var n = e.amplitude || { _q: [], _iq: {} }; var r = t.createElement("script")
+            ; r.type = "text/javascript"; r.async = true
+            ; r.src = "https://cdn.amplitude.com/libs/amplitude-4.5.2-min.gz.js"
+            ; r.onload = function () {
+                if (e.amplitude.runQueuedFunctions) {
+                    e.amplitude.runQueuedFunctions()
+                } else {
+                    console.log("[Amplitude] Error: could not load SDK")
+                }
+            }
+            ; var i = t.getElementsByTagName("script")[0]; i.parentNode.insertBefore(r, i)
+            ; function s(e, t) {
+            e.prototype[t] = function () {
+                this._q.push([t].concat(Array.prototype.slice.call(arguments, 0))); return this
+            }
+            }
+        var o = function () { this._q = []; return this }
+            ; var a = ["add", "append", "clearAll", "prepend", "set", "setOnce", "unset"]
+            ; for (var u = 0; u < a.length; u++) { s(o, a[u]) } n.Identify = o; var c = function () {
+            this._q = []
+                ; return this
+            }
+            ; var l = ["setProductId", "setQuantity", "setPrice", "setRevenueType", "setEventProperties"]
+            ; for (var p = 0; p < l.length; p++) { s(c, l[p]) } n.Revenue = c
+            ; var d = ["init", "logEvent", "logRevenue", "setUserId", "setUserProperties", "setOptOut",
+                "setVersionName", "setDomain", "setDeviceId", "setGlobalUserProperties", "identify",
+                "clearUserProperties", "setGroup", "logRevenueV2", "regenerateDeviceId", "logEventWithTimestamp",
+                "logEventWithGroups", "setSessionId", "resetSessionId"]
+            ; function v(e) {
+                function t(t) {
+                e[t] = function () {
+                    e._q.push([t].concat(Array.prototype.slice.call(arguments, 0)))
+                }
+                }
+                for (var n = 0; n < d.length; n++) { t(d[n]) }
+            } v(n); n.getInstance = function (e) {
+                e = (!e || e.length === 0 ? "$default_instance" : e).toLowerCase()
+                    ; if (!n._iq.hasOwnProperty(e)) { n._iq[e] = { _q: [] }; v(n._iq[e]) } return n._iq[e]
+            }
+            ; e.amplitude = n
+    })(window, document);
+
+    amplitude.getInstance().init("020683e4bf07b8dafbc2de739f50d56d");
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+    !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () {
+            n.callMethod ?
+            n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+        };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+        n.queue = []; t = b.createElement(e); t.async = !0;
+        t.src = v; s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '560882297725738');
+    fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=560882297725738&ev=PageView&noscript=1" /></noscript>
+<!-- End Facebook Pixel Code -->
+
+        
+
+        
+            <script>
+    window.intercomSettings = {
+        app_id: "zqbvfqge"
+    };
+</script>
+<script>
+    (function () { var w = window; var ic = w.Intercom; if (typeof ic === "function") { ic('reattach_activator'); ic('update', intercomSettings); } else { var d = document; var i = function () { i.c(arguments) }; i.q = []; i.c = function (args) { i.q.push(args) }; w.Intercom = i; function l() { var s = d.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'https://widget.intercom.io/widget/zqbvfqge'; var x = d.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x); } if (w.attachEvent) { w.attachEvent('onload', l); } else { w.addEventListener('load', l, false); } } })()
+</script>
+
+        
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-168800472-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-168800472-1');
+        </script>
+
+        <!-- Google tag Analytics 4 (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-KWKXV8R8CC');
+        </script>
+
+        <!-- Global site tag (gtag.js) - Google Ads: 925429926 -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-925429926"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-925429926');
+        </script>
+
+        
+
+        <script type="text/javascript" data-page='airtime' data-hasPricing='true' src="javascripts/amplitude.js"></script>
+
+        <script type="text/javascript">
+            (function(c,l,a,r,i,t,y){
+                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "p1fy0tpkfi");
+        </script>
+        
+    
+ 
+    <script type="text/javascript" data-page='airtime' src="javascripts/main.js"></script>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KWKXV8R8CC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KWKXV8R8CC');
+</script>
+<body>
+    <div class="site-meta">
+    
+        <article class="text">
+            <h3>Important Notice: New Billing Structure and Terms of Service Update</h3>
+            <p>We are writing to announce several significant and positive updates to our platform, including revised Terms of Service, a new billing and invoicing system and revised product request process.</p>
+        </article>
+        <article class="image">
+            <a href="https://status.africastalking.com/incidents/11rpwtkkxnm4" target="_blank" class="orange button">
+                Read More Here
+            </a>
+        </article>
+    
+</div>
+<header>
+    <a href="index.html" class="logo">
+    </a>
+    <nav>
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Product</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="airtime.html" target="_self">Airtime</a>
+                    
+                        <a href="chat.html" target="_self">Chat</a>
+                    
+                        <a href="sms.html" target="_self">SMS</a>
+                    
+                        <a href="ussd.html" target="_self">USSD</a>
+                    
+                        <a href="voice.html" target="_self">Voice</a>
+                    
+                        <a href="mobiledata.html" target="_self">Mobile Data</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="pricing.html" target="_self">Pricing</a>
+            
+        
+            
+                <a href="marketplace.html" target="_self">Marketplace</a>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">Developers</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                    
+                        <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <span class="dropdown">
+                    <a data-toggle="dropdown">About Us</a>
+                    
+                    <ul class="dropdown-menu">
+                    
+                        <a href="blog.html" target="_self">Blog</a>
+                    
+                        <a href="about.html" target="_self">Our Story</a>
+                    
+                    </ul>
+                </span>
+            
+        
+            
+                <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+            
+        
+            <span class="dropdown">
+                <a data-toggle="dropdown">
+                    <svg width="24" height="24" viewBox="0 0 24 24" focusable="false" id="i18n_icon">
+                        <path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"></path>
+                    </svg>
+                </a>                
+                <ul class="dropdown-menu">
+                    <a href="airtime@lang=en.html">English (EN)</a>
+                    <!-- <a href="?lang=sw">Swahili (SW)</a>
+                    <a href="?lang=fr">French (FR)</a> -->
+                </ul>
+            </span>
+         
+            <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+        
+        
+        <a id="sidebar_toggle">☰</a>
+    </nav>
+</header>
+<nav class="sidebar">
+    <a class="close">Close<i>✖</i></a>
+    
+        
+            <span class="sub-menu">
+                <a>Product</a>
+                
+                <ul class="menu">
+                
+                    <a href="airtime.html" target="_self">Airtime</a>
+                
+                    <a href="chat.html" target="_self">Chat</a>
+                
+                    <a href="sms.html" target="_self">SMS</a>
+                
+                    <a href="ussd.html" target="_self">USSD</a>
+                
+                    <a href="voice.html" target="_self">Voice</a>
+                
+                    <a href="mobiledata.html" target="_self">Mobile Data</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="pricing.html" target="_self">Pricing</a>
+        
+    
+        
+            <a href="marketplace.html" target="_self">Marketplace</a>
+        
+    
+        
+            <span class="sub-menu">
+                <a>Developers</a>
+                
+                <ul class="menu">
+                
+                    <a href="https://community.africastalking.com/" target="_blank">Community</a>
+                
+                    <a href="https://developers.africastalking.com/" target="_blank">Documentation</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <span class="sub-menu">
+                <a>About Us</a>
+                
+                <ul class="menu">
+                
+                    <a href="blog.html" target="_self">Blog</a>
+                
+                    <a href="about.html" target="_self">Our Story</a>
+                
+                </ul>
+            </span>
+        
+    
+        
+            <a href="http://help.africastalking.com" target="_blank">FAQ</a>
+        
+    
+     
+        <a class="button orange" href="https://account.africastalking.com/auth/login/" target="_self">Login</a>
+    
+</nav>
+<script >
+    function handleToggle() {
+        const fnClick = (event) => {
+            if (event.target.matches('.avatar')) {
+                document.querySelector('#toggleDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleDropdown')?.classList.add('hidden');
+            }
+
+            if (event.target.matches('.sm-avatar')) {
+                document.querySelector('#toggleSideDropdown')?.classList.toggle('hidden');
+            } else {
+                document.querySelector('#toggleSideDropdown')?.classList.add('hidden');
+            }
+        };
+        
+        document.addEventListener('click', fnClick);
+    };
+
+    document.addEventListener('DOMContentLoaded', (event) => {
+        handleToggle();
+    });
+    
+</script>
+<section id="cookie_consent" class="hidden">
+    <div class="message">
+        We use cookies and similar technologies to improve your experience on our site. To learn more about this, view our
+        <a class="link" href="privacy_policy.html" target="_blank">Privacy Policy</a>
+    </div>
+    <div class="buttons">
+        <a id="accept_btn" class="btn" href="javascript:void(0)">Got it!</a>
+    </div>
+</section>
+<script>
+const storageType = localStorage;
+const consentPropertyName = 'cookie_consent';
+
+const showPopup = () => !storageType.getItem(consentPropertyName);
+const saveToStorage = () => storageType.setItem(consentPropertyName, 'accept');
+
+window.addEventListener("load", () => {
+    const cookiePopup = document.getElementById('cookie_consent');
+    const acceptBtn = document.getElementById('accept_btn');
+
+    const acceptFn = event => {
+        saveToStorage();
+        cookiePopup.classList.add('hidden');
+    };
+
+    acceptBtn.addEventListener('click', acceptFn);
+
+    if (showPopup()) {
+        setTimeout(() => {
+            cookiePopup.classList.remove('hidden');
+        }, 20);
+    }
+
+});
+</script>
+    <section class="banner">
+        <article class="text">
+			<h2>Airtime</h2>
+			<p>A quick, painless, scalable API for distributing virtual airtime across mobile service providers in Africa.</p>
+			<a target="_blank" href="https://account.africastalking.com/pricing" class="green button">Start Building <object class="arrow" type="image/svg+xml" data="img/arrow.svg"></object></a>
+		</article>
+		<article class="image">
+			<img src="https://cms.africastalking.com/uploads/phone_25c3fca236.png" alt="phone.png">
+		</article>
+    </section>
+	<section class="products">
+		<article class="text">
+			<h3>Product Overview</h3>
+			<p><p>We offer airtime distribution services instantly to mobile subscribers with instant notifications on delivery or failure. Using our Airtime APIs attracts discounts on every transaction saving money for you.</p></p>
+		</article>
+		<article class="product_grid">
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/delivery_notifications_9103aaff26.svg" alt="delivery_notifications.svg">
+					<div class="content">
+						<h4>Delivery Notifications</h4>
+						<p>We receive and share success or failure notifications for all Airtime requests processed to your application.</p>
+					</div>
+				</article>
+			</div>
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/high_capacity_05518f1c89.svg" alt="high_capacity.svg">
+					<div class="content">
+						<h4>High Capacity</h4>
+						<p>Our Airtime gateway is built to handle thousands of concurrent requests at any one time.</p>
+					</div>
+				</article>
+			</div>
+			
+			<div class="product_column">
+				<article class="product_card">
+					<img src="https://cms.africastalking.com/uploads/earn_discounts_91b771ddf8.svg" alt="earn_discounts.svg">
+					<div class="content">
+						<h4>Earn Discounts</h4>
+						<p>Every Airtime transaction attracts a discount that you can use to monetize your API calls.</p>
+					</div>
+				</article>
+			</div>
+			
+		</article>
+	</section>
+	<!-- <section class="use_cases">
+		<span class="use_cases_background"></span>
+		<article class="use_cases_videos">
+			<span class="video_wrapper">
+				<video width="100%" height="100%" controls>
+					<source src="movie?.mp4" type="video/mp4">
+					<source src="movie?.ogg" type="video/ogg">
+					Your browser does not support the video tag?.
+				</video>
+			</span>
+		</article>
+		<article class="text">
+			<h3>Examples of use cases</h3>
+			<p>or incididunt ut labore et dolore magna aliqua?. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+				nisi ut aliquip ex ea commodo consequat?. Duis aute irure dolor in reprehenderit
+			</p>
+			<p>
+				n voluptate velit esse cillum dolore eu fugiat nulla pariatur?. Excepteur sint occaecat cupidatat non proident, sunt
+				in culpa qui officia deserunt mollit anim id est laborum?."
+			</p>
+			<a href="/" class="orange button">Read their story <object class="arrow" type="image/svg+xml" data="img/arrow.svg"></object></a>
+		</article>
+	</section> -->
+	<section class="use_cases_2">
+		<h3>Use cases</h3>
+		<div class="container">
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/micro_payments_solutions_c04af0d890.svg" alt="micro_payments_solutions.svg">
+				<h4>Micro-payment solutions</h4>
+				<p>Virtual airtime is one of the most efficient channels for making micro payments to a large group of people in emerging markets. Our platform makes it easy to build a solution like this and earn discounts when doing it.</p>
+			</article>
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/incentivising_users_b748156596.svg" alt="incentivising_users.svg">
+				<h4>Incentivising Users</h4>
+				<p>Airtime rewards can be a great incentive for a mobile subscriber to take part in an activity. Use it to drive up survey response rates, run mass-market advertising campaigns or promote content.</p>
+			</article>
+			
+			<article class="card">
+				<img src="https://cms.africastalking.com/uploads/reselling_15be2ed21d.svg" alt="reselling.svg">
+				<h4>Reselling</h4>
+				<p>Our APIs make it easy to build and scale businesses that distribute airtime to the masses. Our pricing structure is also geared towards resellers, with discounts earned for all airtime distributed.</p>
+			</article>
+			
+		</div>
+	</section>
+	<section class="developers">
+		<object class="section_icon" type="image/svg+xml" data="img/section_icon.svg"></object>
+		<h3>Where developers learn and build</h3>
+		<article class="code">
+			<article class="editor">
+				<div class="container">
+					<div class="raw-html-embed"><div class="container">
+<span class="blue"># import package</span>
+<span><span class="brown">import</span> africastalking</span>
+<br>
+<span class="blue">#initialize SDK</span>
+<span>username = "YOUR_USERNAME"</span>
+<br>
+<span class="blue"># Initialize a service e.g. airtime</span>
+<span>airtime = africastalking.<span class="grey">AIRTIME</span></span>
+<br>
+<span class="blue"># Use the service synchronously</span>
+<span>response = airtime.send([{<br><span class="indent"><span class="orange">phoneNumber</span>: "+2547XXXXXXXX", <br><span class="orange">amount</span>: "KES 200"</span><br>}])</span>
+<br>
+<span><span class="orange">print</span>(response)</span>
+</div></div>
+				</div>
+			</article>
+			<article class="description">
+				<p class="yoda">AT Developers</p>
+				<h4>Airtime 101 - Sending Airtime</h4>
+				<p class="content"><p>In this tutorial, we'll send our first bit of airtime with a simple script. Buckle up!</p></p>
+				<a target="_blank" href="https://developers.africastalking.com/docs/airtime/sending" class="orange button">See sample code</a>
+			</article>
+		</article>
+	</section>
+	<section class="pricing">
+	<span id="pricing" class="pricing_target"></span>
+	<h3>Pricing</h3>
+	<span class="dropdown tabmenu button">
+		<a data-toggle="dropdown">Kenya</a>
+		<ul class="dropdown-menu toggle">
+			<a data-tab="kenya">Kenya</a>
+			<a data-tab="uganda">Uganda</a>
+			<a data-tab="nigeria">Nigeria</a>
+			<a data-tab="drcongo">DR Congo</a>
+			<a data-tab="rwanda">Rwanda</a>
+			<a data-tab="ethiopia">Ethiopia</a>
+			<a data-tab="south_africa">South Africa</a>
+			<a data-tab="tanzania">Tanzania</a>
+			<a data-tab="ghana">Ghana</a>
+			<a data-tab="malawi">Malawi</a>
+			<a data-tab="zambia">Zambia</a>
+			<a data-tab="zimbabwe">Zimbabwe</a>
+			<a data-tab="ivoryCoast">Ivory Coast</a>
+			<a data-tab="cameroon">Cameroon</a>
+			<a data-tab="senegal">Senegal</a>
+			<a data-tab="mozambique">Mozambique</a>
+		</ul>
+	</span>
+	<article class="table tabs">
+
+		<div class="kenya tab show">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>KES 0 - 19,999</th>
+					<th>Plus Plan<br>KES 20,000 - 99,999</th>
+					<th>Premium Plan<br>KES 100,000 - 399,999</th>
+					<th>Max Plan<br>KES 400,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								All Telcos
+							</td>
+							<td>
+								6%
+							</td>
+							<td>
+								4%
+							</td>
+							<td>
+								4%
+							</td>
+							<td>
+								5%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="uganda tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>UGX 0 - 2,999,999</th>
+					<th>Plus Plan<br>UGX 3,000,000 - 14,999,999</th>
+					<th>Premium Plan<br>UGX 15,000,000 - 29,999,999</th>
+					<th>Max Plan<br>UGX 30,000,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Lyca Mobile	
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Airtel
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								MTN
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								3%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="nigeria tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>NGN 0 - 99,999</th>
+					<th>Plus Plan<br>NGN 100,000 - 499,999</th>
+					<th>Premium Plan<br>NGN 500,000 - 999,999</th>
+					<th>Max Plan<br>NGN 1,000,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Airtel
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								2.5%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Glo
+							</td>
+							<td>
+								3%
+							</td>
+							<td>
+								4%
+							</td>
+							<td>
+								4.5%
+							</td>
+							<td>
+								4.5%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								MTN
+							</td>
+							<td>
+								0.25%
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								9Mobile
+							</td>
+							<td>
+								2%
+							</td>
+							<td>
+								2%
+							</td>
+							<td>
+								2%
+							</td>
+							<td>
+								2%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="drcongo tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan</th>
+					<th>Plus Plan</th>
+					<th>Premium Plan</th>
+					<th>Max Plan</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Africell
+							</td>
+							<td>
+								0.50%
+							</td>
+							<td>
+								1.00%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.50%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Airtel
+							</td>
+							<td>
+								0.50%
+							</td>
+							<td>
+								1.00%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.50%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Orange
+							</td>
+							<td>
+								0.50%
+							</td>
+							<td>
+								1.00%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.50%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Vodacom
+							</td>
+							<td>
+								0.50%
+							</td>
+							<td>
+								1.00%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.50%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Sochitel
+							</td>
+							<td>
+								0.50%
+							</td>
+							<td>
+								1.00%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.50%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="tanzania tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br/>TZS 0 - 300,000</th>
+					<th>Plus Plan<br/>TZS 300,001 - 1,000,000</th>
+					<th>Premium Plan<br/>TZS 1,000,001 - 5,000,000</th>
+					<th>Max Plans<br>TZS 5,000,001+</br></th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Tigo
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Vodacom
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Airtel
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Zantel
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Viettel
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								TTCL
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Halotel
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="ethiopia tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>ETB 0 -35,999</th>
+					<th>Plus Plan<br>ETB 36,000 -70,999</th>
+					<th>Premium Plan<br>ETB 71,000 - 106,999</th>
+					<th>Max Plan<br>ETB 150,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Ethiotel
+							</td>
+							<td>
+								2%
+							</td>
+							<td>
+								2%
+							</td>
+							<td>
+								2%
+							</td>
+							<td>
+								2%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="malawi tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan <br>MWK 0 - 85,000</th>
+					<th>Plus Plan <br>MWK 85,001 - 340,000</th>
+					<th>Premium Plan <br>MWK 340,001 - 800,000</th>
+					<th>Max Plan <br>MWK 800,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								All Telcos
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								2.5%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="zambia tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>ZMW 0 - 4,199</th>
+					<th>Plus Plan<br>ZMW 4,200 - 20,999</th>
+					<th>Premium Plan<br>ZMW 21,000 - 83,999</th>
+					<th>Max Plan<br>ZMW 84,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Airtel
+							</td>
+							<td>
+								0.50%
+							</td>
+							<td>
+								0.75%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.50%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Zamtel
+							</td>
+							<td>
+								1.00%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.75%
+							</td>
+							<td>
+								2.00%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								MTN
+							</td>
+							<td>
+								2%
+							</td>
+							<td>
+								2.25%
+							</td>
+							<td>
+								2.75%
+							</td>
+							<td>
+								3.00%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="zimbabwe tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>USD 0 - 200</th>
+					<th>Plus Plan<br>USD 201 - 950</th>
+					<th>Premium Plan<br>USD 951 - 3,500</th>
+					<th>Max Plan<br>USD 3,501+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Econet
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								0.8%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.2%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="rwanda tab ">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>RWF 0 - 199,999</th>
+					<th>Plus Plan<br>RWF 200,000 - 899,999</th>
+					<th>Premium Plan<br>RWF 900,000 - 3,999,999</th>
+					<th>Max Plan<br>RWF 4,000,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								MTN
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="south_africa tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>ZAR 0 - 3,999</th>
+					<th>Plus Plan<br>ZAR 4,000 - 15,999</th>
+					<th>Premium Plan<br>ZAR 16,000 - 65,999</th>
+					<th>Max Plan<br>ZAR 66,000 +</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								Cell C
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								MTN
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								0.8%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.2%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Telkom
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+						<tr>
+							<td>
+								Vodacom
+							</td>
+							<td>
+								0.5%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1.25%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="senegal tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>XOF 0 - 100,000</th>
+					<th>Plus Plan<br>XOF 100,000 - 500,000</th>
+					<th>Premium Plan<br>XOF 500,000 - 2,000,000</th>
+					<th>Max Plan<br>XOF 2,000,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								All Telcos
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1%
+							</td>
+							<td>
+								1%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="cameroon tab ">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>CFA 0 - 100,000</th>
+					<th>Plus Plan<br>CFA 100,000 - 500,000</th>
+					<th>Premium Plan<br>CFA 500,000 - 2,000,000</th>
+					<th>Max Plan<br>CFA 2,000,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								All Telcos
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="ivoryCoast tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>FCFA 0 - 100,000</th>
+					<th>Plus Plan<br>FCFA 100,000 - 500,000</th>
+					<th>Premium Plan<br>FCFA 500,000 - 2,500,000</th>
+					<th>Max Plan<br>FCFA 2,500,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								All Telcos
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="ghana tab ">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>GHS 0 - 1,089</th>
+					<th>Plus Plan<br>GHS 1,090 - 5,999</th>
+					<th>Premium Plan<br>GHS 5,450 - 20,999</th>
+					<th>Max Plan<br>GHS 21,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								All Telcos
+							</td>
+							<td>
+								0.50%
+							</td>
+							<td>
+								1.00%
+							</td>
+							<td>
+								1.50%
+							</td>
+							<td>
+								1.75%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+		<div class="mozambique tab">
+			<table>
+				<thead>
+					<th>Telco</th>
+					<th>Basic Plan<br>MZN 0 - 499,999</th>
+					<th>Plus Plan<br>MZN 500,000 - 2,499,999</th>
+					<th>Max Plans<br>MZN 2,500,000+</th>
+				</thead>
+				<tbody>
+					
+						<tr>
+							<td>
+								All Telcos
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+							<td>
+								1.5%
+							</td>
+						</tr>
+						
+				</tbody>
+			</table>
+		</div>
+	</article>
+</section>
+	<section class="sign_up">
+    <object class="section_pattern" type="image/svg+xml" data="img/section_pattern.svg"></object>
+    <article>
+        <h3>Ready to get started?</h3>
+        
+            <a class="orange button" target="_blank" href="https://account.africastalking.com/auth/register/">Yes, Sign me up!</a>
+        
+    </article>
+</section>
+	<footer>
+    
+        <nav class="">
+            <h4>PRODUCTS</h4>
+            
+                <a href="sms.html" target="_self">SMS</a>
+            
+                <a href="ussd.html" target="_self">USSD</a>
+            
+                <a href="voice.html" target="_self">Voice</a>
+            
+                <a href="airtime.html" target="_self">Airtime</a>
+            
+                <a href="mobiledata.html" target="_self">Mobile Data</a>
+            
+                <a href="chat.html" target="_self">Chat</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>RESOURCES</h4>
+            
+                <a href="http://help.africastalking.com/" target="_blank">Support</a>
+            
+                <a href="https://developers.africastalking.com/" target="_blank">Developers</a>
+            
+                <a href="https://github.com/AfricasTalkingLtd" target="_blank">Github</a>
+            
+                <a href="https://status.africastalking.com/" target="_blank">Status</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>COMPANY</h4>
+            
+                <a href="about.html" target="_self">Our Story</a>
+            
+                <a href="about/index.html#contactus" target="_self">Contact Us</a>
+            
+                <a href="careers.html" target="_self">Careers</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>LEGAL</h4>
+            
+                <a href="terms_of_service.html" target="_self">Terms of Service</a>
+            
+                <a href="privacy_policy.html" target="_self">Privacy Policy</a>
+            
+                <a href="service_level_agreement.html" target="_self">Service Level Agreement</a>
+            
+                <a href="code_of_conduct.html" target="_self">Code of Conduct</a>
+            
+                <a href="marketplace/terms_of_service.html" target="_self">Marketplace Terms of Service</a>
+            
+        </nav>
+   
+        <nav class="">
+            <h4>FIND US</h4>
+            
+                <a href="https://www.facebook.com/africastalking/" target="_blank">Facebook</a>
+            
+                <a href="https://twitter.com/Africastalking/" target="_blank">Twitter</a>
+            
+                <a href="https://www.instagram.com/africastalking" target="_blank">Instagram</a>
+            
+                <a href="https://www.linkedin.com/company/africa&#39;s-talking-ltd" target="_blank">LinkedIn</a>
+            
+                <a href="https://www.youtube.com/channel/UCqzHjklPY_mis5xhp9YtAeg/" target="_blank">YouTube</a>
+            
+                <a href="https://www.tiktok.com/@africas_talking" target="_blank">TikTok</a>
+            
+                <a href="https://join.slack.com/t/africastalking/shared_invite/zt-38sb51cab-QdjmqAkVrUjuDwnEeuUFrg" target="_blank">Slack</a>
+            
+        </nav>
+   
+  
+    
+<!-- LinkedIn Code -->
+<script type="text/javascript">
+    _linkedin_partner_id = "4142660";
+    window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+    window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+    </script><script type="text/javascript">
+    (function(l) {
+    if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+    window.lintrk.q=[]}
+    var s = document.getElementsByTagName("script")[0];
+    var b = document.createElement("script");
+    b.type = "text/javascript";b.async = true;
+    b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+    s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=4142660&fmt=gif" />
+</noscript>
+<!-- End LinkedIn Code -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P4L29FT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Meta Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '289767037505403');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=289767037505403&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+<!-- Twitter conversion tracking base code and event code -->
+<script>
+    !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+    
+    },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+    
+    a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+    
+    twq('config','o516o');
+    
+    twq('event', 'tw-o516o-obux5');
+    
+</script>
+<!-- End Twitter conversion tracking base code and event code -->
+    
+
+                                                            
+<script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};var o=document.createElement("script");o.type="text/javascript",o.async=!0,o.src=i+"?sdkid="+e+"&lib="+t;var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+    
+      ttq.load('CPEO71BC77UCF4LD92T0');
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+                                                              
+<script>
+    window.onTurnstileLoad = function () {};
+    turnstile.ready(function () {
+        turnstile.render('#turnstile-container', {
+            sitekey: '0x4AAAAAAABVXqfHB2J3qqKD',
+            callback: function (token) {
+                document.getElementById('cf-turnstile-response').value = token;
+            },
+            'error-callback': function () {
+                console.error('Turnstile failed to load or validate.');
+            }
+        });
+    });
+</script>
+    <style>
+        footer:after{
+            content:"Africa's Talking. All rights reserved. © 2025";
+            height: 1px;
+            display: block;
+            position: absolute;
+            bottom: 100px;
+            background-color: #ffffff2b;
+            text-align: center;
+            line-height: 45px;
+            color: #ffffff80;
+            font-size: 10px;
+            font-family: "Montserrat", sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</footer>
+</body>
+</html>
